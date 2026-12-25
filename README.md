@@ -1,0 +1,55 @@
+# awesome-free-vibecoding
+
+[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://t.me/+JjijkUMAYDQ3MDIy)
+
+Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills, MCP servers, plugins, and practical vibecoding lifehacks (Claude Code, Cursor, Antigravity, DeepSeek Harness, Codex, Cline).
+
+Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
+
+**Last updated / Обновлено:** 25.12.2026 19:11 MSK
+
+## 🆓 Бесплатно прямо сейчас / Free Right Now
+
+| Service / Сервис | What's free / Что бесплатно | Limits / Лимиты | Until / Срок | Checked / Проверено | Link |
+|---|---|---|---|---|---|
+| **context-mode** | Бесплатный локальный плагин для кодинг-агентов: выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5 | — | — | 2026-12-25 | [Source](https://github.com/mksglu/context-mode) |
+
+## 🧩 Agent Skills / Скиллы
+
+| Tool / Материал | Summary / Суть | Source |
+|---|---|---|
+| [**На GitHub появился плагин context-mode для вывода инструментов вне контекста агента**](https://github.com/mksglu/context-mode) | На GitHub появился бесплатный локальный плагин context-mode, который, по описанию автора, держит вывод инструментов вне контекстного окна кодинг-агента. В репозитории указаны… | github.com |
+| [**Anthropic открыла репозиторий skills с примерами Agent Skills для Claude**](https://github.com/anthropics/skills) | Anthropic выложила в открытый доступ репозиторий anthropics/skills — набор папок с инструкциями, скриптами и ресурсами, которые Claude подгружает для отдельных задач. Многие… | GitHub Trending |
+| [**oil-video: скилл для Claude Code, Codex и Cursor для генерации моушн-видео**](https://github.com/oil-oil/oil-video) | На GitHub появился репозиторий oil-oil/oil-video — скилл для AI-агентов Claude Code, Codex и Cursor, который, по описанию автора, генерирует моушн-графику и видео. Часть стилей —… | github.com |
+
+## 🔌 Plugins & MCP / Плагины и MCP
+
+| Tool / Материал | Summary / Суть | Source |
+|---|---|---|
+| [**Tuna добавила Markdown-копии страниц документации и llms.txt для ИИ-агентов**](https://habr.com/ru/companies/tuna/articles/1124076/) | Компания Tuna сообщила, что у каждой страницы её документации на Docusaurus теперь есть Markdown-копия, а оглавление собрано в llms.txt. По заголовку Accept: text/markdown nginx… | Хабр ИИ |
+| [**Опубликован открытый просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub выложили проект elvisc06/antigravity-context-viewer — открытый инструмент для Google Antigravity Desktop и CLI. По описанию репозитория, он показывает расход… | github.com |
+| [**Google выложила на GitHub репозиторий Agent Skills для Google Cloud**](https://github.com/google/skills) | Google опубликовала на GitHub репозиторий google/skills с Agent Skills для своих продуктов и технологий, включая Google Cloud. Навыки ставятся одной командой npx skills add… | GitHub Trending |
+| [**NVIDIA выложила в открытый доступ NOCA — агента для desktop, браузера и терминала**](https://github.com/NVIDIA/NOCA) | NVIDIA опубликовала на GitHub проект NOCA (NVIDIA Open Computer Agent) — экспериментальный набор инструментов с computer-use агентом и CLI для работы с desktop-приложениями,… | GitHub Trending |
+| [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
+
+## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
+
+| Tool / Материал | Summary / Суть | Source |
+|---|---|---|
+| [**Fermion Research анонсировала Neutrino-2 — reasoning-модель 26B в 4.8 ГБ**](https://www.fermionresearch.com/research/neutrino-2/) | Fermion Research опубликовала анонс Neutrino-2 — reasoning-модели и движка, которые, по заявлению компании, занимают 4.8 ГБ при 26 млрд параметров. В комментариях на Hacker News… | fermionresearch.com |
+| [**ZeroTier сообщил об инциденте и рекомендовал пересоздать сети**](https://status.zerotier.com/posts/details/PEAUZTB) | ZeroTier сообщил об инциденте безопасности и рекомендовал пользователям создать новые сети и перенести все устройства. На бесплатном тарифе доступна одна сеть, поэтому для… | status.zerotier.com |
+| [**Habr разобрал, как не дать Mac уснуть во время работы ИИ-агента**](https://habr.com/ru/articles/1124844/) | В статье на Habr автор lumiomac разбирает, как macOS решает, когда переходить в сон, и какую блокировку сна держать, чтобы локальный ИИ-агент не остановился. Повод — ситуация,… | habr.com |
+
+---
+
+## Stay Updated / Как не пропускать
+
+This README is automatically generated from verified posts in [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
+
+Канал публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
+- `#бесплатно` — бесплатные модели, лимиты, промо
+- `#скиллы` — скиллы для Claude Code, DeepSeek Harness, Antigravity
+- `#плагины` — плагины, расширения, MCP-серверы
+- `#лайфхаки` — экономия токенов, времени и денег
+- `#грабли` — реальные ошибки, баги и риски
+- `#рецепт` — короткие сценарии на 60 секунд
