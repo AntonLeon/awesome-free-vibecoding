@@ -6,13 +6,36 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
 
-**Last updated / Обновлено:** 25.12.2026 19:11 MSK
+**Last updated / Обновлено:** 25.12.2026 20:07 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
 | Service / Сервис | What's free / Что бесплатно | Limits / Лимиты | Until / Срок | Checked / Проверено | Link |
 |---|---|---|---|---|---|
 | **context-mode** | Бесплатный локальный плагин для кодинг-агентов: выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5 | — | — | 2026-12-25 | [Source](https://github.com/mksglu/context-mode) |
+
+## 🤖 Free Models on OpenRouter (Live API)
+
+| Model ID | Context | Link | First Seen |
+|---|---:|---|---|
+| `particle-ai/particle-1:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
+| `prime-intellect/intellect-4:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
+| `z-ai/glm-5.3:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/z-ai/glm-5.3:free) | 2026-12-25 |
+| `~z-ai/glm-latest:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/~z-ai/glm-latest:free) | 2026-12-25 |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
+| `scaledown/toolcall:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
+| `google/gemma-4-26b-a4b-it:free` | 262 144 | [OpenRouter](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | 2026-12-25 |
+| `google/gemma-4-31b-it:free` | 262 144 | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `recursive/flint-v1.1:free` | 262 144 | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
+| `~recursive/flint-latest:free` | 262 144 | [OpenRouter](https://openrouter.ai/~recursive/flint-latest:free) | 2026-12-25 |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
+| `google/lyria-3-clip-preview` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-3-clip-preview) | 2026-12-25 |
+| `google/lyria-3-pro-preview` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-3-pro-preview) | 2026-12-25 |
+| `google/lyria-4` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
+| `liquid/lfm-3-1.7b:free` | 262 144 | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
+| `openrouter/free` | 200 000 | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
 
 ## 🧩 Agent Skills / Скиллы
 
