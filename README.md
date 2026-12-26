@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
 
-**Last updated / Обновлено:** 25.12.2026 20:07 MSK
+**Last updated / Обновлено:** 26.12.2026 11:00 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -43,6 +43,8 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 |---|---|---|
 | [**На GitHub появился плагин context-mode для вывода инструментов вне контекста агента**](https://github.com/mksglu/context-mode) | На GitHub появился бесплатный локальный плагин context-mode, который, по описанию автора, держит вывод инструментов вне контекстного окна кодинг-агента. В репозитории указаны… | github.com |
 | [**Anthropic открыла репозиторий skills с примерами Agent Skills для Claude**](https://github.com/anthropics/skills) | Anthropic выложила в открытый доступ репозиторий anthropics/skills — набор папок с инструкциями, скриптами и ресурсами, которые Claude подгружает для отдельных задач. Многие… | GitHub Trending |
+| [**Опубликован открытый Skill article2media для Claude Code и Codex**](https://github.com/threerocks/article2media) | На GitHub опубликован открытый Skill article2media для Claude Code и Codex, который по описанию автора превращает статью или видео в материалы для Xiaohongshu, длинные изображения… | github.com |
+| [**Archify: Agent Skill для Claude Code и Codex, превращающий код в диаграммы**](https://github.com/tt-a1i/archify) | На GitHub опубликован открытый проект tt-a1i/archify — Agent Skill, который, по описанию автора, превращает идею, план или кодовую базу в интерактивную диаграмму либо ответ на… | tt-a1i/archify |
 | [**oil-video: скилл для Claude Code, Codex и Cursor для генерации моушн-видео**](https://github.com/oil-oil/oil-video) | На GitHub появился репозиторий oil-oil/oil-video — скилл для AI-агентов Claude Code, Codex и Cursor, который, по описанию автора, генерирует моушн-графику и видео. Часть стилей —… | github.com |
 
 ## 🔌 Plugins & MCP / Плагины и MCP
@@ -51,8 +53,10 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 |---|---|---|
 | [**Tuna добавила Markdown-копии страниц документации и llms.txt для ИИ-агентов**](https://habr.com/ru/companies/tuna/articles/1124076/) | Компания Tuna сообщила, что у каждой страницы её документации на Docusaurus теперь есть Markdown-копия, а оглавление собрано в llms.txt. По заголовку Accept: text/markdown nginx… | Хабр ИИ |
 | [**Опубликован открытый просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub выложили проект elvisc06/antigravity-context-viewer — открытый инструмент для Google Antigravity Desktop и CLI. По описанию репозитория, он показывает расход… | github.com |
+| [**Anthropic открыла исходный код бета-версии sandbox-runtime для изоляции процессов**](https://github.com/anthropics/sandbox-runtime) | Anthropic опубликовала в открытом доступе бета-версию Sandbox Runtime (srt) — инструмента, который ограничивает доступ процессов к файлам и сети на уровне ОС без контейнера.… | GitHub Trending |
 | [**Google выложила на GitHub репозиторий Agent Skills для Google Cloud**](https://github.com/google/skills) | Google опубликовала на GitHub репозиторий google/skills с Agent Skills для своих продуктов и технологий, включая Google Cloud. Навыки ставятся одной командой npx skills add… | GitHub Trending |
 | [**NVIDIA выложила в открытый доступ NOCA — агента для desktop, браузера и терминала**](https://github.com/NVIDIA/NOCA) | NVIDIA опубликовала на GitHub проект NOCA (NVIDIA Open Computer Agent) — экспериментальный набор инструментов с computer-use агентом и CLI для работы с desktop-приложениями,… | GitHub Trending |
+| [**MCP servers v2.10.0 закрывает утечку токена в mcp-server-git**](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) | Вышел релиз modelcontextprotocol/servers v2.10.0: в mcp-server-git исправлена уязвимость GHSA-wmqp-mjqx-wrvr, затронуты версии по 2026.12.18 включительно, исправление — в… | modelcontextprotocol/servers |
 | [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
 
 ## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
