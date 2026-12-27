@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
 
-**Last updated / Обновлено:** 27.12.2026 16:35 MSK
+**Last updated / Обновлено:** 27.12.2026 16:49 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
