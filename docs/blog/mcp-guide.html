@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP-серверы для вайбкодинга: что это и с чего начать — Вайбкод Daily</title>
+  <meta name="description" content="MCP (Model Context Protocol) — открытый протокол, который позволяет кодинг-агенту подключаться к внешним инструментам и данным: файлам, GitHub, базам данных, браузеру. Если Agent…">
+  <link rel="canonical" href="https://antonleon.github.io/awesome-free-vibecoding/blog/mcp-guide.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="MCP-серверы для вайбкодинга: что это и с чего начать — Вайбкод Daily">
+  <meta property="og:description" content="MCP (Model Context Protocol) — открытый протокол, который позволяет кодинг-агенту подключаться к внешним инструментам и данным: файлам, GitHub, базам данных, браузеру. Если Agent…">
+  <meta property="og:url" content="https://antonleon.github.io/awesome-free-vibecoding/blog/mcp-guide.html">
+  <meta property="og:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MCP-серверы для вайбкодинга: что это и с чего начать — Вайбкод Daily">
+  <meta name="twitter:description" content="MCP (Model Context Protocol) — открытый протокол, который позволяет кодинг-агенту подключаться к внешним инструментам и данным: файлам, GitHub, базам данных, браузеру. Если Agent…">
+  <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%2322d3ee' font-family='Arial'%3EВ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "MCP-серверы для вайбкодинга: что это и с чего начать", "description": "MCP (Model Context Protocol) — открытый протокол, который позволяет кодинг-агенту подключаться к внешним инструментам и данным: файлам, GitHub, базам данных, браузеру. Если Agent…", "datePublished": "27.12.2026", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/mcp-guide.html"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Вайбкод <span>Daily</span></a>
+    <nav>
+      <a href="../index.html#inside">Что внутри</a>
+      <a href="../free-models.html">Модели</a>
+      <a href="../skills.html">Скиллы</a>
+      <a href="../plugins.html">Плагины</a>
+      <a href="../blog/index.html">Блог</a>
+      <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог</a>
+    </nav>
+  </header>
+  <main>
+    <div class="article">
+  <div class="breadcrumbs"><a href="../index.html">Главная</a> / <a href="index.html">Блог</a> / MCP-серверы для вайбкодинга: что это и с чего начать</div>
+  <h1>MCP-серверы для вайбкодинга: что это и с чего начать</h1>
+  <p class="muted">27.12.2026</p>
+  <p>MCP (Model Context Protocol) — открытый протокол, который позволяет кодинг-агенту подключаться к внешним инструментам и данным: файлам, GitHub, базам данных, браузеру. Если Agent Skills — это инструкции, то MCP-серверы — это «руки» агента. Разбираем, зачем они нужны и с чего начать.</p>
+<h2>Зачем агенту MCP</h2>
+<p>Без MCP агент видит в основном файлы проекта и терминал. С MCP-серверами он может:</p>
+<ul>
+<li>читать и менять задачи в трекере;</li>
+<li>искать по документации и базам знаний;</li>
+<li>работать с GitHub: issues, pull requests, репозитории;</li>
+<li>управлять браузером и проверять интерфейс;</li>
+<li>подключаться к базам данных и внутренним API.</li>
+</ul>
+<p>Серверы бывают локальными (запускаются на вашей машине) и удалёнными (доступны по URL). Подключение обычно описывается в конфиге агента: команда запуска, переменные окружения и список инструментов.</p>
+<h2>С чего начать</h2>
+<ol>
+<li><strong>Определите задачу.</strong> Не ставьте десять серверов сразу. Начните с одного: например, доступ к GitHub или чтение документации.</li>
+<li><strong>Проверьте права.</strong> MCP-сервер может читать файлы и ходить в сеть. Давайте минимум прав и не передавайте лишние токены.</li>
+<li><strong>Смотрите на обновления.</strong> В декабре 2026 в <code>modelcontextprotocol/servers</code> v2.10.0 закрыли утечку токена в <code>mcp-server-git</code>: сообщения об ошибках могли отдавать модели URL с токеном. <code>mcp-server-git</code> и <code>mcp-server-time</code> теперь требуют Python 3.11+.</li>
+<li><strong>Проверяйте совместимость.</strong> Разные агенты поддерживают MCP по-разному: где-то это плагин, где-то отдельная настройка. Читайте документацию конкретного инструмента.</li>
+</ol>
+<h2>Полезные примеры из канала</h2>
+<ul>
+<li><code>context-mode</code> — локальный плагин, который выносит вывод инструментов из контекстного окна агента в песочницу с поиском SQLite FTS5. Заявлено сокращение байтов в контексте на 99%, но команды установки и методики расчёта в описании нет.</li>
+<li><code>mcp-server-git</code> — доступ к Git-репозиториям; обновляйтесь до версии с исправлением утечки токена.</li>
+<li><code>Playwright MCP</code> — управление браузером через структурированные снимки страниц.</li>
+</ul>
+<p>Больше плагинов и MCP-серверов — на странице <a href="https://antonleon.github.io/awesome-free-vibecoding/plugins.html">«Плагины и MCP»</a>. Если хотите быть в курсе новых инструментов и ограничений — подписывайтесь на <a href="https://t.me/vaibkod_daily">«Вайбкод Daily»</a>.</p>
+</div>
+<section class="cta">
+  <h2>Подписывайтесь на «Вайбкод Daily»</h2>
+  <p>Каждый день — короткие, проверяемые обновления про ИИ и разработку. Без спама, накруток и громких заголовков.</p>
+  <a class="button primary" href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">Открыть канал в Telegram</a>
+</section>
+  </main>
+  <footer>
+    <p>© 2026 Вайбкод Daily · <a href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">@vaibkod_daily</a> · <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог на GitHub</a></p>
+    <p class="muted">Страница обновляется автоматически. Последнее обновление: 27.12.2026.</p>
+  </footer>
+</body>
+</html>

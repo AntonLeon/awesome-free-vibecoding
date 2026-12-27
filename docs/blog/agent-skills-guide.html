@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Skills для Claude Code: что это, как установить и где искать — Вайбкод Daily</title>
+  <meta name="description" content="Agent Skills — это способ дать кодинг-агенту готовую инструкцию под конкретную задачу: папку с файлом SKILL.md , скриптами и ресурсами. Агент подгружает навык, когда задача…">
+  <link rel="canonical" href="https://antonleon.github.io/awesome-free-vibecoding/blog/agent-skills-guide.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Agent Skills для Claude Code: что это, как установить и где искать — Вайбкод Daily">
+  <meta property="og:description" content="Agent Skills — это способ дать кодинг-агенту готовую инструкцию под конкретную задачу: папку с файлом SKILL.md , скриптами и ресурсами. Агент подгружает навык, когда задача…">
+  <meta property="og:url" content="https://antonleon.github.io/awesome-free-vibecoding/blog/agent-skills-guide.html">
+  <meta property="og:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agent Skills для Claude Code: что это, как установить и где искать — Вайбкод Daily">
+  <meta name="twitter:description" content="Agent Skills — это способ дать кодинг-агенту готовую инструкцию под конкретную задачу: папку с файлом SKILL.md , скриптами и ресурсами. Агент подгружает навык, когда задача…">
+  <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%2322d3ee' font-family='Arial'%3EВ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Agent Skills для Claude Code: что это, как установить и где искать", "description": "Agent Skills — это способ дать кодинг-агенту готовую инструкцию под конкретную задачу: папку с файлом SKILL.md , скриптами и ресурсами. Агент подгружает навык, когда задача…", "datePublished": "27.12.2026", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/agent-skills-guide.html"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Вайбкод <span>Daily</span></a>
+    <nav>
+      <a href="../index.html#inside">Что внутри</a>
+      <a href="../free-models.html">Модели</a>
+      <a href="../skills.html">Скиллы</a>
+      <a href="../plugins.html">Плагины</a>
+      <a href="../blog/index.html">Блог</a>
+      <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог</a>
+    </nav>
+  </header>
+  <main>
+    <div class="article">
+  <div class="breadcrumbs"><a href="../index.html">Главная</a> / <a href="index.html">Блог</a> / Agent Skills для Claude Code: что это, как установить и где искать</div>
+  <h1>Agent Skills для Claude Code: что это, как установить и где искать</h1>
+  <p class="muted">27.12.2026</p>
+  <p>Agent Skills — это способ дать кодинг-агенту готовую инструкцию под конкретную задачу: папку с файлом <code>SKILL.md</code>, скриптами и ресурсами. Агент подгружает навык, когда задача совпадает с его описанием. Разбираем, как это работает и с чего начать.</p>
+<h2>Как устроен навык</h2>
+<p>Каждый навык — отдельная папка. Внутри обязательный <code>SKILL.md</code> с двумя ключевыми полями: <code>name</code> и <code>description</code>. В описании — что навык делает и когда его применять. Дополнительно могут лежать скрипты, шаблоны и справочные материалы.</p>
+<p>Anthropic опубликовала репозиторий <code>anthropics/skills</code> с примерами: документные навыки для <code>docx</code>, <code>pdf</code>, <code>pptx</code> и <code>xlsx</code>, набор <code>example-skills</code>, спецификацию Agent Skills и шаблон для собственного навыка. Многие навыки — под Apache 2.0. Google выложила <code>google/skills</code> с навыками для Google Cloud: IAM, онбординг, архитектура решений, RAG на GKE и AlloyDB, BigQuery AI &amp; ML, Agent Platform и Agent Gateway.</p>
+<h2>Как установить</h2>
+<p>В Claude Code репозиторий Anthropic подключается как маркетплейс плагинов:</p>
+<pre><code>/plugin marketplace add anthropics/skills
+/plugin install document-skills@anthropic-agent-skills
+/plugin install example-skills@anthropic-agent-skills
+</code></pre>
+<p>Навыки Google ставятся через установщик <code>npx</code>:</p>
+<pre><code>npx skills add google/skills
+npx skills update
+</code></pre>
+<p>Установщик спрашивает, какие навыки ставить, каких агентов настроить и в каком объёме — для проекта или глобально. Если <code>npx</code> нет, понадобится Node.js.</p>
+<h2>Что важно знать</h2>
+<ul>
+<li><strong>Это примеры, а не гарантия.</strong> Anthropic прямо пишет, что навыки в репозитории приведены для демонстрации и обучения, а поведение Claude может отличаться от примеров.</li>
+<li><strong>Проверяйте лицензии и ограничения.</strong> В описании <code>google/skills</code> нет лицензии, номера версии и перечня поддерживаемых агентов; независимой проверки пользы навыков нет.</li>
+<li><strong>Свой навык — это просто.</strong> Создайте папку, положите <code>SKILL.md</code> с <code>name</code> и <code>description</code>, добавьте скрипты и ресурсы. Начните с одной небольшой задачи, которую делаете регулярно.</li>
+</ul>
+<h2>Где искать навыки</h2>
+<p>Мы собираем разобранные в канале скиллы на странице <a href="https://antonleon.github.io/awesome-free-vibecoding/skills.html">«Agent Skills»</a>. Там же — ссылки на первоисточники и ограничения. Больше практичных разборов и бесплатных инструментов — в <a href="https://t.me/vaibkod_daily">«Вайбкод Daily»</a>.</p>
+</div>
+<section class="cta">
+  <h2>Подписывайтесь на «Вайбкод Daily»</h2>
+  <p>Каждый день — короткие, проверяемые обновления про ИИ и разработку. Без спама, накруток и громких заголовков.</p>
+  <a class="button primary" href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">Открыть канал в Telegram</a>
+</section>
+  </main>
+  <footer>
+    <p>© 2026 Вайбкод Daily · <a href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">@vaibkod_daily</a> · <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог на GitHub</a></p>
+    <p class="muted">Страница обновляется автоматически. Последнее обновление: 27.12.2026.</p>
+  </footer>
+</body>
+</html>
