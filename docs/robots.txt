@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antonleon.github.io/awesome-free-vibecoding/sitemap.xml
