@@ -1,12 +1,12 @@
 # awesome-free-vibecoding
 
-[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://t.me/+JjijkUMAYDQ3MDIy)
+[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://t.me/+JjijkUMAYDQ3MDIy) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-22d3ee)](https://antonleon.github.io/awesome-free-vibecoding/)
 
 Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills, MCP servers, plugins, and practical vibecoding lifehacks (Claude Code, Cursor, Antigravity, DeepSeek Harness, Codex, Cline).
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
 
-**Last updated / Обновлено:** 27.12.2026 11:00 MSK
+**Last updated / Обновлено:** 27.12.2026 16:28 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
