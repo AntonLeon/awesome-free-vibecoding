@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами — Вайбкод Daily</title>
+  <meta name="description" content="Неделя прошла без громких релизов, зато с несколькими практичными обновлениями: где-то урезали системный промпт, где-то закрыли утечку токена, а где-то добавили поиск по истории…">
+  <link rel="canonical" href="https://antonleon.github.io/awesome-free-vibecoding/blog/obnovleniya-nedeli.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами — Вайбкод Daily">
+  <meta property="og:description" content="Неделя прошла без громких релизов, зато с несколькими практичными обновлениями: где-то урезали системный промпт, где-то закрыли утечку токена, а где-то добавили поиск по истории…">
+  <meta property="og:url" content="https://antonleon.github.io/awesome-free-vibecoding/blog/obnovleniya-nedeli.html">
+  <meta property="og:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами — Вайбкод Daily">
+  <meta name="twitter:description" content="Неделя прошла без громких релизов, зато с несколькими практичными обновлениями: где-то урезали системный промпт, где-то закрыли утечку токена, а где-то добавили поиск по истории…">
+  <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%2322d3ee' font-family='Arial'%3EВ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами", "description": "Неделя прошла без громких релизов, зато с несколькими практичными обновлениями: где-то урезали системный промпт, где-то закрыли утечку токена, а где-то добавили поиск по истории…", "datePublished": "27.12.2026", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/obnovleniya-nedeli.html"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Вайбкод <span>Daily</span></a>
+    <nav>
+      <a href="../index.html#inside">Что внутри</a>
+      <a href="../free-models.html">Модели</a>
+      <a href="../skills.html">Скиллы</a>
+      <a href="../plugins.html">Плагины</a>
+      <a href="../blog/index.html">Блог</a>
+      <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог</a>
+    </nav>
+  </header>
+  <main>
+    <div class="article">
+  <div class="breadcrumbs"><a href="../index.html">Главная</a> / <a href="index.html">Блог</a> / Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами</div>
+  <h1>Поиск по сессиям, экономия контекста и HTML в MP4: шесть обновлений для работы с ИИ-агентами</h1>
+  <p class="muted">27.12.2026</p>
+  <p>Неделя прошла без громких релизов, зато с несколькими практичными обновлениями: где-то урезали системный промпт, где-то закрыли утечку токена, а где-то добавили поиск по истории сессий. Ниже — короткий разбор того, что можно подключить уже сейчас.</p>
+<h2>DeepSeek Harness: поиск по сессиям и более позднее сжатие контекста</h2>
+<p>Вышел альфа-релиз <code>dsh-v0.4.0-alpha.2</code>. Главное практическое изменение — полнотекстовый поиск по сессиям: боковая панель ищет по заголовкам, тексту сообщений, рассуждениям и вызовам инструментов, и тот же индекс используют поисковые инструменты модели.</p>
+<p>Второй момент, влияющий на расход контекста: механизм компрессии переработан. Сжатие теперь происходит позже, сразу генерирует сводку и сохраняет результаты инструментов целиком. Инструкции Computer Use вынесены в отдельный скилл <code>cua</code> и загружаются по требованию — это сокращает системный промпт.</p>
+<p>Релиз ломающий:</p>
+<ul>
+<li>PTC-рантайм переведён на scoped-repl;</li>
+<li>агенты создаются через <code>agents.create</code> вместо <code>AgentLoop.create</code>;</li>
+<li>сервис Forge разделён на шесть подсервисов;</li>
+<li>для миграции нужен upgrade guide.</li>
+</ul>
+<p>Также TypeScript 7.1 стал версией по умолчанию, TypeScript 6 оставлен запасным вариантом. Исправлены пропущенный контекст текущего хода у форкнутых субагентов, смещение кликов и перетаскиваний в Windows CUA при разном масштабе мониторов и лишняя потеря качества изображений при низком пиксельном бюджете DeepSeek.</p>
+<p>Это альфа: сроки стабильного релиза и список затронутых конфигураций в источнике не указаны.</p>
+<h2>MCP servers v2.10.0: закрыта утечка токена в mcp-server-git</h2>
+<p>В релизе <code>modelcontextprotocol/servers</code> v2.10.0 исправлена уязвимость GHSA-wmqp-mjqx-wrvr. Затронуты версии <code>mcp-server-git</code> по 2026.12.18 включительно, исправление — в 2026.12.25.</p>
+<p>Суть проблемы: сообщения об ошибках могли передавать модели URL удалённого репозитория с токеном в имени пользователя, query или фрагменте. Теперь все сообщения об ошибках редактируются так же, как вывод <code>git_remote</code>. Побочный эффект — после URL с query или фрагментом остальная часть сообщения скрывается, поэтому часть ошибок больше не показывает причину от Git.</p>
+<p>Что важно при обновлении:</p>
+<ul>
+<li><code>mcp-server-git</code> и <code>mcp-server-time</code> теперь требуют Python 3.11 или новее;</li>
+<li>на Python 3.10 pip продолжит ставить предыдущие версии без исправлений;</li>
+<li>в релиз также вошли server-filesystem 2.6.0, server-everything 2.5.1 и Python-пакеты mcp-server-fetch, mcp-server-git, mcp-server-time версии 2026.12.25.</li>
+</ul>
+<p>Данных о том, были ли случаи эксплуатации уязвимости, в источнике нет.</p>
+<h2>Reverse API Engineer: сайт как типизированный API-клиент</h2>
+<p>Проект <code>kalil0321/reverse-api-engineer</code> — бесплатный Python-инструмент под MIT-лицензией, опубликованный на PyPI. По описанию авторов, он превращает сайты в типизированные API-клиенты и работает с Claude Code, Codex, Cursor и OpenCode.</p>
+<p>Как устроен: инструмент открывает браузер, записывает сетевой трафик в HAR-файл, а модель по этому файлу пишет клиент на Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C или PowerShell.</p>
+<p>Установка:</p>
+<pre><code>uv tool install reverse-api-engineer
+# или
+pip install reverse-api-engineer
+</code></pre>
+<p>Скилл для агентов ставится командой:</p>
+<pre><code>npx skills add kalil0321/reverse-api-engineer
+</code></pre>
+<p>Требования: Python 3.11+, Node.js 20.19+ для режима chrome-mcp, Chrome 146+ для headed-запусков. На Intel macOS и 32-битном Windows установка не поддерживается из-за зависимости cryptography.</p>
+<p>Оговорка: бенчмарков, данных о лимитах и независимой проверки заявления «любой сайт» в источнике нет — описание основано на README и тегах GitHub Trending.</p>
+<h2>HyperFrames от HeyGen: монтаж через HTML и рендер в MP4</h2>
+<p>Репозиторий <code>heygen-com/hyperframes</code> — открытый видеоредактор на TypeScript. По описанию проекта, видео можно монтировать и переделывать через Claude Code, Codex, MCP или приложение HyperFrames Studio, а ролик собирается из HTML и рендерится в MP4.</p>
+<p>В темах репозитория указаны agent-skills, claude-code, mcp, html-to-video, ffmpeg, gsap, puppeteer, motion-graphics и remotion-alternative. Домашняя страница — hyperframes.studio. На момент публикации — 114 217 звёзд.</p>
+<p>Чего в описании нет: лицензии, версии и даты релиза, инструкции по установке, системных требований и ограничений. Независимых проверок работы редактора тоже не приводится.</p>
+<h2>Archify: диаграммы из кода как Agent Skill</h2>
+<p><code>tt-a1i/archify</code> — Agent Skill на JavaScript, который, по описанию автора, превращает идею, план или кодовую базу в интерактивную диаграмму либо ответ на одну страницу. Заявлены 10 типов диаграмм, режим Architecture Diagnosis, Story video и PR walkthroughs, поддержка Claude Code, Codex, Cursor и других кодинг-агентов.</p>
+<p>Среди тегов — Mermaid, diagrams-as-code, opencode, deepseek-harness и dsh-plugin. Отдельный сайт проекта — archify.si.</p>
+<p>Команды установки, лицензии и ограничений в описании нет, как и данных о том, как именно работают Story video и PR walkthroughs.</p>
+<h2>article2media: статья или видео → материалы для соцсетей</h2>
+<p>Открытый Skill <code>threerocks/article2media</code> для Claude Code и Codex. По описанию автора, он превращает статью или видео в материалы для Xiaohongshu, длинные изображения в журнальном формате, вёрстку для WeChat и короткие видео с AI-озвучкой.</p>
+<p>Пайплайн работает с текстом статьи или с транскриптом видео из Douyin, Bilibili и YouTube. Заявлены 21 тема оформления, автоматическая приёмка результата и отсутствие npm-зависимостей. Язык проекта — JavaScript, на момент публикации — 742 звезды.</p>
+<p>Инструкции по установке, лимитов, списка поддерживаемых моделей и условий лицензии в описании нет.</p>
+<h2>Сводка</h2>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Что даёт</th>
+<th>Ограничения по данным источника</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepSeek Harness alpha.2</td>
+<td>Поиск по сессиям, более позднее сжатие контекста, вынос Computer Use в скилл</td>
+<td>Альфа, ломающие изменения, нужен upgrade guide</td>
+</tr>
+<tr>
+<td>MCP servers v2.10.0</td>
+<td>Исправление утечки токена в mcp-server-git</td>
+<td>Python 3.11+, на 3.10 ставятся старые версии</td>
+</tr>
+<tr>
+<td>Reverse API Engineer</td>
+<td>HAR → типизированный API-клиент на 10 языках</td>
+<td>Нет бенчмарков и независимой проверки</td>
+</tr>
+<tr>
+<td>HyperFrames</td>
+<td>HTML → MP4, монтаж через агентов и MCP</td>
+<td>Нет лицензии, версии и требований в описании</td>
+</tr>
+<tr>
+<td>Archify</td>
+<td>Диаграммы и разбор архитектуры как Skill</td>
+<td>Нет команды установки и лицензии</td>
+</tr>
+<tr>
+<td>article2media</td>
+<td>Статья или видео → форматы для соцсетей</td>
+<td>Нет инструкции по установке и лимитов</td>
+</tr>
+</tbody>
+</table>
+<h2>Бесплатно прямо сейчас</h2>
+<p><strong>context-mode</strong> — локальный плагин для кодинг-агентов, который выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5. Лимит и срок не указаны. Репозиторий: https://github.com/mksglu/context-mode</p>
+<hr />
+<p>Больше разборов инструментов и обновлений для Claude Code, Cursor, Codex и MCP — в канале на VC.ru: https://t.me/+U1bzVrU82344YTEy</p>
+</div>
+<section class="cta">
+  <h2>Подписывайтесь на «Вайбкод Daily»</h2>
+  <p>Каждый день — короткие, проверяемые обновления про ИИ и разработку. Без спама, накруток и громких заголовков.</p>
+  <a class="button primary" href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">Открыть канал в Telegram</a>
+</section>
+  </main>
+  <footer>
+    <p>© 2026 Вайбкод Daily · <a href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">@vaibkod_daily</a> · <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог на GitHub</a></p>
+    <p class="muted">Страница обновляется автоматически. Последнее обновление: 27.12.2026.</p>
+  </footer>
+</body>
+</html>

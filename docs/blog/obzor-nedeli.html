@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily</title>
+  <meta name="description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <link rel="canonical" href="https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily">
+  <meta property="og:description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <meta property="og:url" content="https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html">
+  <meta property="og:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily">
+  <meta name="twitter:description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%2322d3ee' font-family='Arial'%3EВ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели", "description": "На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…", "datePublished": "27.12.2026", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Вайбкод <span>Daily</span></a>
+    <nav>
+      <a href="../index.html#inside">Что внутри</a>
+      <a href="../free-models.html">Модели</a>
+      <a href="../skills.html">Скиллы</a>
+      <a href="../plugins.html">Плагины</a>
+      <a href="../blog/index.html">Блог</a>
+      <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог</a>
+    </nav>
+  </header>
+  <main>
+    <div class="article">
+  <div class="breadcrumbs"><a href="../index.html">Главная</a> / <a href="index.html">Блог</a> / Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели</div>
+  <h1>Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели</h1>
+  <p class="muted">27.12.2026</p>
+  <p>На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness выпустил альфу dsh-v0.4.0-alpha.2 с полнотекстовым поиском по сессиям и ломающими изменениями, а релиз MCP servers v2.10.0 закрыл утечку токена в mcp-server-git. Ниже — сводка по всем отобранным проектам и разбор двух главных находок.</p>
+<h2>Сводная таблица</h2>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Что даёт</th>
+<th>Лимиты и ограничения</th>
+<th>Ссылка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reverse API Engineer</td>
+<td>Открывает браузер, записывает сетевой трафик в HAR и по нему генерирует клиент на Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C или PowerShell. Лицензия MIT, есть пакет на PyPI, скилл для Claude Code, Codex, Cursor и OpenCode</td>
+<td>Python 3.11+, Node.js 20.19+ для режима chrome-mcp, Chrome 146+ для headed-запусков. Не поддерживается установка на Intel macOS и 32-битном Windows из-за зависимости cryptography. Бенчмарков и данных о лимитах нет</td>
+<td>https://github.com/kalil0321/reverse-api-engineer</td>
+</tr>
+<tr>
+<td>DeepSeek Harness dsh-v0.4.0-alpha.2</td>
+<td>Полнотекстовый поиск по сессиям (заголовки, сообщения, рассуждения, вызовы инструментов), изменённая компрессия контекста, TypeScript 7.1 по умолчанию, загрузка инструкций Computer Use по требованию через скилл cua</td>
+<td>Альфа-версия с ломающими изменениями: PTC-рантайм переведён на scoped-repl, агенты создаются через agents.create вместо AgentLoop.create, сервис Forge разделён на шесть подсервисов. Для миграции нужен upgrade guide</td>
+<td>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2</td>
+</tr>
+<tr>
+<td>HyperFrames</td>
+<td>Открытый видеоредактор от HeyGen на TypeScript: ролик собирается из HTML и рендерится в MP4, работа через Claude Code, Codex, MCP или HyperFrames Studio</td>
+<td>В описании нет лицензии, версии, даты релиза, инструкции по установке, системных требований и ограничений</td>
+<td>https://github.com/heygen-com/hyperframes</td>
+</tr>
+<tr>
+<td>Archify</td>
+<td>Agent Skill для Claude Code, Codex, Cursor и других кодинг-агентов: превращает идею, план или кодовую базу в интерактивную диаграмму либо ответ на одну страницу. Заявлены 10 типов диаграмм, Architecture Diagnosis, Story video и PR walkthroughs</td>
+<td>Нет команды установки, лицензии и ограничений; как именно работают Story video и PR walkthroughs, не описано</td>
+<td>https://github.com/tt-a1i/archify</td>
+</tr>
+<tr>
+<td>MCP servers v2.10.0</td>
+<td>Исправление GHSA-wmqp-mjqx-wrvr в mcp-server-git: сообщения об ошибках больше не передают модели URL с токеном. В релиз также вошли server-filesystem 2.6.0, server-everything 2.5.1 и Python-пакеты mcp-server-fetch, mcp-server-git, mcp-server-time версии 2026.12.25</td>
+<td>Затронуты версии mcp-server-git по 2026.12.18 включительно. mcp-server-git и mcp-server-time требуют Python 3.11+; на Python 3.10 pip продолжает ставить предыдущие версии без исправлений. После URL с query или фрагментом остальная часть сообщения скрывается, поэтому часть ошибок Git не показывает причину</td>
+<td>https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0</td>
+</tr>
+<tr>
+<td>article2media</td>
+<td>Skill для Claude Code и Codex: превращает статью или видео в материалы для Xiaohongshu, длинные изображения в журнальном формате, вёрстку для WeChat и короткие видео с AI-озвучкой. Видео из Douyin, Bilibili и YouTube сначала переводится в транскрипт. Заявлены 21 тема и автоматическая приёмка</td>
+<td>Нет инструкции по установке, лимитов, списка поддерживаемых моделей и условий лицензии</td>
+<td>https://github.com/threerocks/article2media</td>
+</tr>
+<tr>
+<td>context-mode</td>
+<td>Бесплатный локальный плагин для кодинг-агентов: выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5</td>
+<td>Лимиты и срок не указаны</td>
+<td>https://github.com/mksglu/context-mode</td>
+</tr>
+</tbody>
+</table>
+<h2>Reverse API Engineer: запись трафика и генерация клиента</h2>
+<p>Проект kalil0321/reverse-api-engineer — бесплатный Python-инструмент с лицензией MIT, опубликованный на PyPI. Схема работы: инструмент открывает браузер, записывает сетевой трафик в HAR-файл, после чего настроенная модель пишет по этому файлу клиент. Список целевых языков — Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C и PowerShell.</p>
+<p>Установка:</p>
+<pre><code>uv tool install reverse-api-engineer
+pip install reverse-api-engineer
+</code></pre>
+<p>Для работы из Claude Code, Codex, Cursor и OpenCode предусмотрен скилл:</p>
+<pre><code>npx skills add kalil0321/reverse-api-engineer
+</code></pre>
+<p>Требования: Python 3.11+, Node.js 20.19+ для режима chrome-mcp, Chrome 146+ для headed-запусков. На Intel macOS и 32-битном Windows установка не поддерживается из-за зависимости cryptography.</p>
+<p>Практический смысл здесь в том, что HAR-файл становится входными данными для генерации кода, а не просто логом для отладки. При этом в README нет бенчмарков, данных о лимитах и независимой проверки заявления «любой сайт» — описание основано на README и тегах GitHub Trending.</p>
+<h2>DeepSeek Harness dsh-v0.4.0-alpha.2: поиск по сессиям и ломающие изменения</h2>
+<p>В репозитории deepseek-ai/deepseek-harness вышел альфа-релиз dsh-v0.4.0-alpha.2. Главное добавление — полнотекстовый поиск по сессиям: боковая панель ищет по заголовкам, тексту сообщений, рассуждениям и вызовам инструментов, и тот же индекс используют поисковые инструменты модели.</p>
+<p>Изменения в работе с контекстом:</p>
+<ul>
+<li>механизм компрессии контекста сжимает позже, сразу генерирует сводку и сохраняет результаты инструментов целиком;</li>
+<li>инструкции Computer Use загружаются по требованию через скилл cua — это сокращает системный промпт и расход контекста;</li>
+<li>компилятор TypeScript 7.1 стал значением по умолчанию, TypeScript 6 оставлен как запасной вариант.</li>
+</ul>
+<p>Ломающие изменения:</p>
+<ul>
+<li>PTC-рантайм переведён на scoped-repl;</li>
+<li>агенты создаются через <code>agents.create</code> вместо <code>AgentLoop.create</code>;</li>
+<li>сервис Forge разделён на шесть подсервисов — для миграции нужен upgrade guide.</li>
+</ul>
+<p>Среди исправлений релиза: пропущенный контекст текущего хода у форкнутых субагентов, смещение кликов и перетаскиваний в Windows CUA при разном масштабе мониторов и лишняя потеря качества изображений при низком пиксельном бюджете DeepSeek.</p>
+<h2>Что не подтверждено</h2>
+<ul>
+<li><strong>Reverse API Engineer</strong>: нет бенчмарков, данных о лимитах и независимой проверки заявления «любой сайт»; описание основано на README и тегах GitHub Trending.</li>
+<li><strong>DeepSeek Harness</strong>: это альфа-версия; не указано, когда выйдет стабильный релиз и какие именно пользовательские конфигурации затронут ломающие изменения.</li>
+<li><strong>HyperFrames</strong>: в описании нет лицензии, версии и даты релиза, инструкции по установке, системных требований и ограничений; независимых проверок работы редактора не приводится.</li>
+<li><strong>Archify</strong>: нет команды установки, лицензии, ограничений и данных о том, как именно работают Story video и PR walkthroughs; независимых отзывов и проверок качества нет.</li>
+<li><strong>MCP servers v2.10.0</strong>: не указано, зафиксированы ли случаи эксплуатации уязвимости, и нет независимого подтверждения её оценки.</li>
+<li><strong>article2media</strong>: нет инструкции по установке, лимитов, списка поддерживаемых моделей и условий лицензии; независимых подтверждений работы пайплайна не приведено.</li>
+</ul>
+<h2>Где следить за обновлениями</h2>
+<p>Разборы и обновления по этим и другим инструментам выходят в канале на Habr: https://t.me/+7mkirQw4pkxmM2M6</p>
+</div>
+<section class="cta">
+  <h2>Подписывайтесь на «Вайбкод Daily»</h2>
+  <p>Каждый день — короткие, проверяемые обновления про ИИ и разработку. Без спама, накруток и громких заголовков.</p>
+  <a class="button primary" href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">Открыть канал в Telegram</a>
+</section>
+  </main>
+  <footer>
+    <p>© 2026 Вайбкод Daily · <a href="https://t.me/vaibkod_daily" target="_blank" rel="noopener">@vaibkod_daily</a> · <a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">Каталог на GitHub</a></p>
+    <p class="muted">Страница обновляется автоматически. Последнее обновление: 27.12.2026.</p>
+  </footer>
+</body>
+</html>
