@@ -1,18 +1,19 @@
 # awesome-free-vibecoding
 
-[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://t.me/+JjijkUMAYDQ3MDIy) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-1440D6)](https://antonleon.github.io/awesome-free-vibecoding/)
+[![VK: Вайбкод Daily](https://img.shields.io/badge/VK-%D0%92%D0%B0%D0%B9%D0%B1%D0%BA%D0%BE%D0%B4__Daily-0077FF?logo=vk)](https://vk.ru/club244624120) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-1440D6)](https://antonleon.github.io/awesome-free-vibecoding/)
 
 Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills, MCP servers, plugins, and practical vibecoding lifehacks (Claude Code, Cursor, Antigravity, DeepSeek Harness, Codex, Cline).
 
-Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
+Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily**](https://vk.ru/club244624120).
 
-**Last updated / Обновлено:** 28.12.2026 11:00 MSK
+**Last updated / Обновлено:** 28.12.2026 14:48 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
 | Service / Сервис | What's free / Что бесплатно | Limits / Лимиты | Until / Срок | Checked / Проверено | Link |
 |---|---|---|---|---|---|
-| **context-mode** | Бесплатный локальный плагин для кодинг-агентов: выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5 | — | — | 2026-12-25 | [Source](https://github.com/mksglu/context-mode) |
+| **context-mode (mksglu/context-mode)** | Открытый плагин, по описанию репозитория бесплатный и локальный: выносит вывод инструментов из контекста кодинг-агента в песочницу с поиском по SQLite FTS5 | — | — | 2026-12-28 | [Source](https://github.com/mksglu/context-mode) |
+| **Reverse API Engineer (kalil0321/reverse-api-engineer)** | Бесплатный Python-инструмент с лицензией MIT, который, по описанию, превращает сайты в типизированные API-клиенты для AI-агентов | Лицензия MIT; требования Python 3.11+, Node.js 20.19+ для режима chrome-mcp,… | — | 2026-12-28 | [Source](https://github.com/kalil0321/reverse-api-engineer) |
 
 ## 🤖 Free Models on OpenRouter (Live API)
 
@@ -62,6 +63,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**Опубликован просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub появился проект elvisc06/antigravity-context-viewer на JavaScript для Google Antigravity Desktop и CLI. По описанию репозитория, он показывает окно контекста в реальном… | elvisc06/antigravity-context-viewer |
 | [**Автор проверил 6 894 публичных MCP-эндпоинта и 30 российских шлюзов**](https://habr.com/ru/articles/1125534/) | Автор статьи на Habr сообщил, что проверил 6 894 удалённых MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов крупных российских компаний. Проверка шла по четырём… | Хабр ИИ |
 | [**PyModel выпустила Rust-MCP-сервер agy-fast-rs для Google Antigravity**](https://github.com/PyModel/agy-fast-rs) | Проект PyModel опубликовал на GitHub agy-fast-rs — MCP-сервер и плагин для Google Antigravity (приложение, IDE и CLI agy), написанный на Rust. Сервер объединяет поиск, правки,… | PyModel/agy-fast-rs |
+| [**ClickHouse выложила Loom — self-hosted сервер контекста для кодинг-агентов с MCP**](https://github.com/ClickHouse/loom) | ClickHouse опубликовала на GitHub проект Loom — self-hosted сервер, который связывает память агента, код и документацию в одном месте. По описанию репозитория, сервер поддерживает… | ClickHouse/loom |
 | [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
 
 ## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
@@ -76,9 +78,9 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 ## Stay Updated / Как не пропускать
 
-This README is automatically generated from verified posts in [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
+This README is automatically generated from verified posts in [**Вайбкод Daily**](https://vk.ru/club244624120).
 
-Канал публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
+Сообщество публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
 - `#бесплатно` — бесплатные модели, лимиты, промо
 - `#скиллы` — скиллы для Claude Code, DeepSeek Harness, Antigravity
 - `#плагины` — плагины, расширения, MCP-серверы
