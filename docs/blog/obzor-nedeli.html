@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily</title>
-  <meta name="description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <title>Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели — Вайбкод Daily</title>
+  <meta name="description" content="На этой неделе заметны два направления: попытки сократить объём данных, попадающих в контекстное окно кодинг-агента, и проверка того, как устроены публичные MCP-эндпоинты. Ниже —…">
   <link rel="canonical" href="https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily">
-  <meta property="og:description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <meta property="og:title" content="Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели — Вайбкод Daily">
+  <meta property="og:description" content="На этой неделе заметны два направления: попытки сократить объём данных, попадающих в контекстное окно кодинг-агента, и проверка того, как устроены публичные MCP-эндпоинты. Ниже —…">
   <meta property="og:url" content="https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html">
   <meta property="og:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели — Вайбкод Daily">
-  <meta name="twitter:description" content="На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…">
+  <meta name="twitter:title" content="Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели — Вайбкод Daily">
+  <meta name="twitter:description" content="На этой неделе заметны два направления: попытки сократить объём данных, попадающих в контекстное окно кодинг-агента, и проверка того, как устроены публичные MCP-эндпоинты. Ниже —…">
   <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23121619'/%3E%3Crect x='0' y='56' width='64' height='8' fill='%231440D6'/%3E%3Ctext x='32' y='41' font-size='32' font-weight='700' text-anchor='middle' fill='%23F6F7F4' font-family='Arial, sans-serif'%3E%D0%92%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Article", "headline": "Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели", "description": "На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness…", "datePublished": "2026-12-27", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html"}
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели", "description": "На этой неделе заметны два направления: попытки сократить объём данных, попадающих в контекстное окно кодинг-агента, и проверка того, как устроены публичные MCP-эндпоинты. Ниже —…", "datePublished": "2026-12-28", "author": {"@type": "Organization", "name": "Вайбкод Daily"}, "publisher": {"@type": "Organization", "name": "Вайбкод Daily"}, "mainEntityOfPage": "https://antonleon.github.io/awesome-free-vibecoding/blog/obzor-nedeli.html"}
   </script>
 </head>
 <body>
@@ -36,13 +36,13 @@
   </div>
 </header>
   <main class="container">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span>/</span><a href="index.html">Блог</a><span>/</span><span>Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели</span></nav>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span>/</span><a href="index.html">Блог</a><span>/</span><span>Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели</span></nav>
 <article class="prose">
   <header class="page-header">
-    <h1>Reverse API Engineer, альфа DeepSeek Harness и исправление утечки токена в mcp-server-git: обзор недели</h1>
-    <p class="page-date"><time datetime="2026-12-27">27.12.2026</time></p>
+    <h1>Вывод инструментов вне контекста агента, аудит MCP-эндпоинтов и ещё четыре проекта недели</h1>
+    <p class="page-date"><time datetime="2026-12-28">28.12.2026</time></p>
   </header>
-  <p>На этой неделе в GitHub-трендах появился Python-инструмент Reverse API Engineer, который по записанному трафику браузера генерирует типизированные API-клиенты. DeepSeek Harness выпустил альфу dsh-v0.4.0-alpha.2 с полнотекстовым поиском по сессиям и ломающими изменениями, а релиз MCP servers v2.10.0 закрыл утечку токена в mcp-server-git. Ниже — сводка по всем отобранным проектам и разбор двух главных находок.</p>
+  <p>На этой неделе заметны два направления: попытки сократить объём данных, попадающих в контекстное окно кодинг-агента, и проверка того, как устроены публичные MCP-эндпоинты. Ниже — сводка по шести публикациям и разбор двух из них.</p>
 <h2>Сводная таблица</h2>
 <table>
 <thead>
@@ -55,86 +55,74 @@
 </thead>
 <tbody>
 <tr>
-<td>Reverse API Engineer</td>
-<td>Открывает браузер, записывает сетевой трафик в HAR и по нему генерирует клиент на Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C или PowerShell. Лицензия MIT, есть пакет на PyPI, скилл для Claude Code, Codex, Cursor и OpenCode</td>
-<td>Python 3.11+, Node.js 20.19+ для режима chrome-mcp, Chrome 146+ для headed-запусков. Не поддерживается установка на Intel macOS и 32-битном Windows из-за зависимости cryptography. Бенчмарков и данных о лимитах нет</td>
-<td>https://github.com/kalil0321/reverse-api-engineer</td>
+<td>context-mode</td>
+<td>Открытый локальный плагин: выносит вывод инструментов из контекстного окна агента в песочницу с поиском по SQLite FTS5. Заявлена работа с Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI и ещё четырьмя агентами, телеметрии нет</td>
+<td>Лимиты не указаны. Команда установки и лицензия в присланном описании не приведены. Цифра «99% fewer bytes» взята из описания репозитория и независимо не проверялась</td>
+<td><a href="https://github.com/mksglu/context-mode">github.com/mksglu/context-mode</a></td>
+</tr>
+<tr>
+<td>Аудит MCP-эндпоинтов (статья на Habr)</td>
+<td>Автор проверил 6 894 публичных MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов российских компаний: четыре read-only запроса и стандарт CIS MCP Server Benchmark</td>
+<td>Независимого подтверждения результатов и полной методики в приведённом фрагменте нет: цифры и выводы принадлежат автору публикации</td>
+<td><a href="https://habr.com/ru/articles/1125534/">habr.com/ru/articles/1125534</a></td>
+</tr>
+<tr>
+<td>agy-fast-rs (PyModel)</td>
+<td>MCP-сервер и плагин для Google Antigravity (приложение, IDE и CLI agy) на Rust: поиск, правки, чтение файлов и проверки в меньшем числе вызовов. Node.js не требуется</td>
+<td>Бенчмарки приведены автором и независимо не подтверждены; условия замеров, инструкция по установке и ограничения в источнике не описаны</td>
+<td><a href="https://github.com/PyModel/agy-fast-rs">github.com/PyModel/agy-fast-rs</a></td>
+</tr>
+<tr>
+<td>reverse-api-engineer</td>
+<td>Бесплатный Python-инструмент (MIT): записывает сетевой трафик в HAR и по нему генерирует типизированный API-клиент. Есть скилл для Claude Code, Codex, Cursor и OpenCode</td>
+<td>Нужны Python 3.11+, Node.js 20.19+ для режима chrome-mcp и Chrome 146+ для headed-запусков. На Intel macOS и 32-битном Windows установка не поддерживается из-за зависимости cryptography. Бенчмарков и данных о лимитах нет</td>
+<td><a href="https://github.com/kalil0321/reverse-api-engineer">github.com/kalil0321/reverse-api-engineer</a></td>
 </tr>
 <tr>
 <td>DeepSeek Harness dsh-v0.4.0-alpha.2</td>
-<td>Полнотекстовый поиск по сессиям (заголовки, сообщения, рассуждения, вызовы инструментов), изменённая компрессия контекста, TypeScript 7.1 по умолчанию, загрузка инструкций Computer Use по требованию через скилл cua</td>
-<td>Альфа-версия с ломающими изменениями: PTC-рантайм переведён на scoped-repl, агенты создаются через agents.create вместо AgentLoop.create, сервис Forge разделён на шесть подсервисов. Для миграции нужен upgrade guide</td>
-<td>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2</td>
+<td>Альфа-релиз: полнотекстовый поиск по сессиям (заголовки, сообщения, рассуждения, вызовы инструментов), изменённая компрессия контекста, TypeScript 7.1 по умолчанию</td>
+<td>Альфа-версия с ломающими изменениями: PTC-рантайм переведён на scoped-repl, агенты создаются через <code>agents.create</code> вместо <code>AgentLoop.create</code>, сервис Forge разделён на шесть подсервисов — нужен upgrade guide. Сроки стабильного релиза не указаны</td>
+<td><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2">github.com/deepseek-ai/deepseek-harness/releases</a></td>
 </tr>
 <tr>
-<td>HyperFrames</td>
-<td>Открытый видеоредактор от HeyGen на TypeScript: ролик собирается из HTML и рендерится в MP4, работа через Claude Code, Codex, MCP или HyperFrames Studio</td>
-<td>В описании нет лицензии, версии, даты релиза, инструкции по установке, системных требований и ограничений</td>
-<td>https://github.com/heygen-com/hyperframes</td>
-</tr>
-<tr>
-<td>Archify</td>
-<td>Agent Skill для Claude Code, Codex, Cursor и других кодинг-агентов: превращает идею, план или кодовую базу в интерактивную диаграмму либо ответ на одну страницу. Заявлены 10 типов диаграмм, Architecture Diagnosis, Story video и PR walkthroughs</td>
-<td>Нет команды установки, лицензии и ограничений; как именно работают Story video и PR walkthroughs, не описано</td>
-<td>https://github.com/tt-a1i/archify</td>
-</tr>
-<tr>
-<td>MCP servers v2.10.0</td>
-<td>Исправление GHSA-wmqp-mjqx-wrvr в mcp-server-git: сообщения об ошибках больше не передают модели URL с токеном. В релиз также вошли server-filesystem 2.6.0, server-everything 2.5.1 и Python-пакеты mcp-server-fetch, mcp-server-git, mcp-server-time версии 2026.12.25</td>
-<td>Затронуты версии mcp-server-git по 2026.12.18 включительно. mcp-server-git и mcp-server-time требуют Python 3.11+; на Python 3.10 pip продолжает ставить предыдущие версии без исправлений. После URL с query или фрагментом остальная часть сообщения скрывается, поэтому часть ошибок Git не показывает причину</td>
-<td>https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0</td>
-</tr>
-<tr>
-<td>article2media</td>
-<td>Skill для Claude Code и Codex: превращает статью или видео в материалы для Xiaohongshu, длинные изображения в журнальном формате, вёрстку для WeChat и короткие видео с AI-озвучкой. Видео из Douyin, Bilibili и YouTube сначала переводится в транскрипт. Заявлены 21 тема и автоматическая приёмка</td>
-<td>Нет инструкции по установке, лимитов, списка поддерживаемых моделей и условий лицензии</td>
-<td>https://github.com/threerocks/article2media</td>
-</tr>
-<tr>
-<td>context-mode</td>
-<td>Бесплатный локальный плагин для кодинг-агентов: выносит вывод инструментов из контекстного окна в песочницу и делает его доступным через поиск SQLite FTS5</td>
-<td>Лимиты и срок не указаны</td>
-<td>https://github.com/mksglu/context-mode</td>
+<td>HyperFrames (HeyGen)</td>
+<td>Открытый видеоредактор на TypeScript: ролик собирается из HTML и рендерится в MP4, работа через Claude Code, Codex, MCP или HyperFrames Studio</td>
+<td>Лицензия, версия, дата релиза, инструкция по установке, системные требования и ограничения в описании не указаны</td>
+<td><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyperframes</a></td>
 </tr>
 </tbody>
 </table>
-<h2>Reverse API Engineer: запись трафика и генерация клиента</h2>
-<p>Проект kalil0321/reverse-api-engineer — бесплатный Python-инструмент с лицензией MIT, опубликованный на PyPI. Схема работы: инструмент открывает браузер, записывает сетевой трафик в HAR-файл, после чего настроенная модель пишет по этому файлу клиент. Список целевых языков — Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C и PowerShell.</p>
-<p>Установка:</p>
-<pre><code>uv tool install reverse-api-engineer
-pip install reverse-api-engineer
-</code></pre>
-<p>Для работы из Claude Code, Codex, Cursor и OpenCode предусмотрен скилл:</p>
-<pre><code>npx skills add kalil0321/reverse-api-engineer
-</code></pre>
-<p>Требования: Python 3.11+, Node.js 20.19+ для режима chrome-mcp, Chrome 146+ для headed-запусков. На Intel macOS и 32-битном Windows установка не поддерживается из-за зависимости cryptography.</p>
-<p>Практический смысл здесь в том, что HAR-файл становится входными данными для генерации кода, а не просто логом для отладки. При этом в README нет бенчмарков, данных о лимитах и независимой проверки заявления «любой сайт» — описание основано на README и тегах GitHub Trending.</p>
-<h2>DeepSeek Harness dsh-v0.4.0-alpha.2: поиск по сессиям и ломающие изменения</h2>
-<p>В репозитории deepseek-ai/deepseek-harness вышел альфа-релиз dsh-v0.4.0-alpha.2. Главное добавление — полнотекстовый поиск по сессиям: боковая панель ищет по заголовкам, тексту сообщений, рассуждениям и вызовам инструментов, и тот же индекс используют поисковые инструменты модели.</p>
-<p>Изменения в работе с контекстом:</p>
+<h2>context-mode: вывод инструментов в песочницу</h2>
+<p>Плагин <code>mksglu/context-mode</code> решает задачу, знакомую тем, кто работает с кодинг-агентами: вывод инструментов занимает контекстное окно и вытесняет оттуда код и постановку задачи. По описанию репозитория, плагин выносит этот вывод в песочницу, а доступ к нему организует через поиск по SQLite FTS5. Заявленный эффект — сокращение объёма данных в контексте на 99%.</p>
+<p>Что указано в репозитории:</p>
 <ul>
-<li>механизм компрессии контекста сжимает позже, сразу генерирует сводку и сохраняет результаты инструментов целиком;</li>
-<li>инструкции Computer Use загружаются по требованию через скилл cua — это сокращает системный промпт и расход контекста;</li>
-<li>компилятор TypeScript 7.1 стал значением по умолчанию, TypeScript 6 оставлен как запасной вариант.</li>
+<li>плагин бесплатный и локальный, телеметрии нет;</li>
+<li>заявлена работа с Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI и ещё четырьмя агентами;</li>
+<li>репозиторий написан на JavaScript; в темах указаны MCP и MCP-сервер, хуки и скиллы Claude Code, плагин для Cursor, расширение для Zed, а также Kiro, Antigravity и OpenClaw;</li>
+<li>по данным GitHub на момент публикации — 44 809 звёзд, домашняя страница — contextmode.ai/engine.</li>
 </ul>
-<p>Ломающие изменения:</p>
+<p>Плагин также входит в список «Бесплатно прямо сейчас»: лимиты и срок там не указаны.</p>
+<p>Что стоит держать в уме: цифра «99% fewer bytes» — это формулировка из описания репозитория, а не результат независимого замера. Команды установки, лицензии и списка ограничений в присланном материале нет, поэтому оценить, как плагин ведёт себя на больших объёмах вывода и какие агенты поддерживаются на практике, по этим данным нельзя.</p>
+<h2>Аудит 6 894 MCP-эндпоинтов и 30 российских шлюзов</h2>
+<p>Вторая находка недели — статья на Habr с результатами проверки публичных MCP-серверов. Автор пишет, что проверил 6 894 удалённых MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов крупных российских компаний. Проверка шла по четырём неразрушающим read-only запросам и по стандарту CIS MCP Server Benchmark; чекер для него, по словам автора, выложила команда Cisco.</p>
+<p>В выборку вошли эндпоинты из мировых реестров и живые шлюзы в банках, ритейле, логистике и B2B SaaS. Автор разбирает, кто уже выкатил MCP в рунете и на каких пунктах CIS Benchmark теряют баллы проверенные сервисы.</p>
+<p>Основные утверждения публикации:</p>
 <ul>
-<li>PTC-рантайм переведён на scoped-repl;</li>
-<li>агенты создаются через <code>agents.create</code> вместо <code>AgentLoop.create</code>;</li>
-<li>сервис Forge разделён на шесть подсервисов — для миграции нужен upgrade guide.</li>
+<li>базовые контроли протокола не проходят даже крупные сервисы;</li>
+<li>треть закрытых серверов в России не заведётся в веб-коннекторах по OAuth 2.1.</li>
 </ul>
-<p>Среди исправлений релиза: пропущенный контекст текущего хода у форкнутых субагентов, смещение кликов и перетаскиваний в Windows CUA при разном масштабе мониторов и лишняя потеря качества изображений при низком пиксельном бюджете DeepSeek.</p>
+<p>Это интересный срез, потому что он показывает разницу между «MCP-сервер работает» и «MCP-сервер соответствует базовым требованиям безопасности и протокола». Но цифры и выводы здесь принадлежат автору статьи: независимого подтверждения и полной методики в приведённом фрагменте нет.</p>
 <h2>Что не подтверждено</h2>
 <ul>
-<li><strong>Reverse API Engineer</strong>: нет бенчмарков, данных о лимитах и независимой проверки заявления «любой сайт»; описание основано на README и тегах GitHub Trending.</li>
-<li><strong>DeepSeek Harness</strong>: это альфа-версия; не указано, когда выйдет стабильный релиз и какие именно пользовательские конфигурации затронут ломающие изменения.</li>
-<li><strong>HyperFrames</strong>: в описании нет лицензии, версии и даты релиза, инструкции по установке, системных требований и ограничений; независимых проверок работы редактора не приводится.</li>
-<li><strong>Archify</strong>: нет команды установки, лицензии, ограничений и данных о том, как именно работают Story video и PR walkthroughs; независимых отзывов и проверок качества нет.</li>
-<li><strong>MCP servers v2.10.0</strong>: не указано, зафиксированы ли случаи эксплуатации уязвимости, и нет независимого подтверждения её оценки.</li>
-<li><strong>article2media</strong>: нет инструкции по установке, лимитов, списка поддерживаемых моделей и условий лицензии; независимых подтверждений работы пайплайна не приведено.</li>
+<li><strong>context-mode, «99% fewer bytes»</strong> — цифра из описания репозитория, независимых замеров нет. README с инструкцией по установке, лицензией и ограничениями в материале отсутствует.</li>
+<li><strong>Аудит MCP-эндпоинтов</strong> — 6 894 эндпоинта, 30 российских шлюзов, выводы про базовые контроли и OAuth 2.1 не подтверждены независимо; полная методика в приведённом фрагменте не описана.</li>
+<li><strong>agy-fast-rs</strong> — «на 93% меньше токенов» для конспектов, «на 85% меньше» для срезов по символам, «в 20,7 раза быстрее» и «на 74% меньше оперативной памяти» в тёплом режиме: это замеры автора, условия не приведены.</li>
+<li><strong>reverse-api-engineer</strong> — заявление «любой сайт» не проверялось, бенчмарков и данных о лимитах нет; описание основано на README и тегах GitHub Trending.</li>
+<li><strong>DeepSeek Harness</strong> — это альфа; не указано, когда выйдет стабильный релиз и какие именно пользовательские конфигурации затронут ломающие изменения.</li>
+<li><strong>HyperFrames</strong> — нет лицензии, версии, даты релиза, инструкции по установке, системных требований и ограничений; независимых проверок работы редактора не приводится.</li>
 </ul>
 <h2>Где следить за обновлениями</h2>
-<p>Разборы и обновления по этим и другим инструментам выходят в канале на Habr: https://t.me/+7mkirQw4pkxmM2M6</p>
+<p>Обновления по этим и другим инструментам выходят в канале: <a href="https://t.me/+7mkirQw4pkxmM2M6">Habr-канал «Вайбкод Daily»</a>.</p>
 </article>
 <section class="cta-band" aria-labelledby="cta-heading">
   <div class="cta-copy">
