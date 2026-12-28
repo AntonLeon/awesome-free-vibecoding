@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://t.me/+JjijkUMAYDQ3MDIy).
 
-**Last updated / Обновлено:** 27.12.2026 17:21 MSK
+**Last updated / Обновлено:** 28.12.2026 10:30 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -41,7 +41,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 | Tool / Материал | Summary / Суть | Source |
 |---|---|---|
-| [**На GitHub появился плагин context-mode для вывода инструментов вне контекста агента**](https://github.com/mksglu/context-mode) | На GitHub появился бесплатный локальный плагин context-mode, который, по описанию автора, держит вывод инструментов вне контекстного окна кодинг-агента. В репозитории указаны… | github.com |
+| [**Плагин context-mode выносит вывод инструментов из контекста кодинг-агента**](https://github.com/mksglu/context-mode) | На GitHub появился открытый плагин mksglu/context-mode, который выносит вывод инструментов из контекстного окна кодинг-агента в песочницу с поиском по SQLite FTS5. По описанию… | mksglu/context-mode |
 | [**Anthropic открыла репозиторий skills с примерами Agent Skills для Claude**](https://github.com/anthropics/skills) | Anthropic выложила в открытый доступ репозиторий anthropics/skills — набор папок с инструкциями, скриптами и ресурсами, которые Claude подгружает для отдельных задач. Многие… | GitHub Trending |
 | [**Опубликован открытый Skill article2media для Claude Code и Codex**](https://github.com/threerocks/article2media) | На GitHub опубликован открытый Skill article2media для Claude Code и Codex, который по описанию автора превращает статью или видео в материалы для Xiaohongshu, длинные изображения… | github.com |
 | [**Archify: Agent Skill для Claude Code и Codex, превращающий код в диаграммы**](https://github.com/tt-a1i/archify) | На GitHub опубликован открытый проект tt-a1i/archify — Agent Skill, который, по описанию автора, превращает идею, план или кодовую базу в интерактивную диаграмму либо ответ на… | tt-a1i/archify |
@@ -60,6 +60,8 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**NVIDIA выложила в открытый доступ NOCA — агента для desktop, браузера и терминала**](https://github.com/NVIDIA/NOCA) | NVIDIA опубликовала на GitHub проект NOCA (NVIDIA Open Computer Agent) — экспериментальный набор инструментов с computer-use агентом и CLI для работы с desktop-приложениями,… | GitHub Trending |
 | [**MCP servers v2.10.0 закрывает утечку токена в mcp-server-git**](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) | Вышел релиз modelcontextprotocol/servers v2.10.0: в mcp-server-git исправлена уязвимость GHSA-wmqp-mjqx-wrvr, затронуты версии по 2026.12.18 включительно, исправление — в… | modelcontextprotocol/servers |
 | [**Опубликован просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub появился проект elvisc06/antigravity-context-viewer на JavaScript для Google Antigravity Desktop и CLI. По описанию репозитория, он показывает окно контекста в реальном… | elvisc06/antigravity-context-viewer |
+| [**Автор проверил 6 894 публичных MCP-эндпоинта и 30 российских шлюзов**](https://habr.com/ru/articles/1125534/) | Автор статьи на Habr сообщил, что проверил 6 894 удалённых MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов крупных российских компаний. Проверка шла по четырём… | Хабр ИИ |
+| [**PyModel выпустила Rust-MCP-сервер agy-fast-rs для Google Antigravity**](https://github.com/PyModel/agy-fast-rs) | Проект PyModel опубликовал на GitHub agy-fast-rs — MCP-сервер и плагин для Google Antigravity (приложение, IDE и CLI agy), написанный на Rust. Сервер объединяет поиск, правки,… | PyModel/agy-fast-rs |
 | [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
 
 ## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
