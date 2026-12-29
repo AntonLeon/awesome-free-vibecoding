@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
 
-**Last updated / Обновлено:** 29.12.2026 11:44 MSK
+**Last updated / Обновлено:** 29.12.2026 11:45 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
