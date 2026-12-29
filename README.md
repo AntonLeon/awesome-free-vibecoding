@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily**](https://vk.ru/club244624120).
 
-**Last updated / Обновлено:** 28.12.2026 14:48 MSK
+**Last updated / Обновлено:** 29.12.2026 11:00 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -49,6 +49,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**Вышла альфа dsh-v0.4.0-alpha.2 DeepSeek Harness с поиском по сессиям и ломающими…**](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2) | В репозитории deepseek-ai/deepseek-harness опубликован альфа-релиз dsh-v0.4.0-alpha.2. В нём добавлен полнотекстовый поиск по сессиям: боковая панель ищет по заголовкам, тексту… | deepseek-ai/deepseek-harness |
 | [**HeyGen выложила в открытый доступ видеоредактор HyperFrames с рендером HTML в MP4**](https://github.com/heygen-com/hyperframes) | На GitHub появился репозиторий heygen-com/hyperframes — открытый видеоредактор от HeyGen на TypeScript. По описанию проекта, видео можно монтировать, создавать и переделывать… | heygen-com/hyperframes |
 | [**Reverse API Engineer превращает сайты в типизированные API-клиенты для AI-агентов**](https://github.com/kalil0321/reverse-api-engineer) | В GitHub-трендах появился проект kalil0321/reverse-api-engineer — бесплатный Python-инструмент с лицензией MIT, который, по описанию, превращает сайты в типизированные… | GitHub Trending |
+| [**Аудит ClawHub нашёл 341 вредоносный навык из 2 857**](https://habr.com/ru/companies/bothub/articles/1126452/) | По сообщению автора статьи со ссылкой на Palo Alto Networks, ручной аудит каталога навыков ClawHub выявил 341 вредоносный навык из 2 857 — примерно каждый восьмой. Исследователь… | Хабр ИИ |
 | [**oil-video: скилл для Claude Code, Codex и Cursor для генерации моушн-видео**](https://github.com/oil-oil/oil-video) | На GitHub появился репозиторий oil-oil/oil-video — скилл для AI-агентов Claude Code, Codex и Cursor, который, по описанию автора, генерирует моушн-графику и видео. Часть стилей —… | github.com |
 
 ## 🔌 Plugins & MCP / Плагины и MCP
