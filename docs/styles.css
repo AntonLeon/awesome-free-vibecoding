@@ -1,13 +1,17 @@
 :root {
-  --paper: #F6F7F4;
-  --surface: #FFFFFF;
-  --surface-alt: #ECEFE9;
-  --ink: #121619;
-  --ink-muted: #4E5861;
-  --rule: #D4DAD2;
-  --accent: #1440D6;
-  --accent-hover: #0E31AD;
-  --accent-soft: #E8EEFF;
+  --paper: #0B102C;
+  --surface: #12173A;
+  --surface-alt: #1A2150;
+  --ink: #F2F5FF;
+  --ink-muted: #A6B2D8;
+  --rule: #2A3268;
+  --rule-strong: #535FA6;
+  --accent: #5AD7F2;
+  --accent-hover: #84E4FA;
+  --accent-btn: #3B5BFF;
+  --accent-btn-hover: #506DFF;
+  --accent-violet: #C57BFF;
+  --accent-soft: #231C52;
   --font-sans: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
   --max: 1120px;
@@ -169,21 +173,21 @@ button:focus-visible {
   text-decoration: none;
 }
 .button.primary {
-  background: var(--accent);
+  background: var(--accent-btn);
   color: #FFFFFF;
 }
 .button.primary:hover {
-  background: var(--accent-hover);
+  background: var(--accent-btn-hover);
   color: #FFFFFF;
 }
 .button.secondary {
   background: var(--surface);
-  border-color: var(--rule);
+  border-color: var(--rule-strong);
   color: var(--ink);
 }
 .button.secondary:hover {
   background: var(--surface-alt);
-  border-color: var(--ink-muted);
+  border-color: var(--accent);
   color: var(--ink);
 }
 
@@ -199,7 +203,7 @@ button:focus-visible {
   font-weight: 600;
   color: var(--ink);
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
 }
 .ledger-rows {
   margin: 0;
@@ -239,7 +243,7 @@ button:focus-visible {
   justify-content: space-between;
   gap: 16px;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
   margin-bottom: 20px;
 }
 .section-head.compact {
@@ -382,7 +386,7 @@ table.data-table {
   padding: 1px 6px;
   border-radius: 3px;
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-violet);
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
@@ -414,7 +418,7 @@ table.data-table {
   color: var(--ink);
 }
 .post-tag {
-  color: var(--accent);
+  color: var(--accent-violet);
 }
 .post-item h3 {
   margin: 0 0 6px;
@@ -497,7 +501,7 @@ table.data-table {
   margin: 48px 0 16px;
   padding: 28px 28px;
   background: var(--surface);
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--accent-btn);
   border-right: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
   border-left: 1px solid var(--rule);
@@ -578,7 +582,7 @@ table.data-table {
 }
 .page-header {
   padding-bottom: 20px;
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
   margin-bottom: 24px;
 }
 .page-header h1 {

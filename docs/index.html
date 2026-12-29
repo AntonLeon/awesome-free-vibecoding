@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="Вайбкод Daily — сообщество ВКонтакте про ИИ и вайбкодинг">
   <meta name="twitter:description" content="Бесплатные модели, скиллы, плагины и разборы ошибок для разработки с ИИ.">
   <meta name="twitter:image" content="https://antonleon.github.io/awesome-free-vibecoding/og.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23121619'/%3E%3Crect x='0' y='56' width='64' height='8' fill='%231440D6'/%3E%3Ctext x='32' y='41' font-size='32' font-weight='700' text-anchor='middle' fill='%23F6F7F4' font-family='Arial, sans-serif'%3E%D0%92%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230B102C'/%3E%3Crect x='0' y='56' width='64' height='8' fill='%233B5BFF'/%3E%3Ctext x='32' y='41' font-size='32' font-weight='700' text-anchor='middle' fill='%235AD7F2' font-family='Arial, sans-serif'%3E%D0%92%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@
     <a class="brand" href="index.html">Вайбкод Daily</a>
     <nav aria-label="Основная навигация">
       <a href="free-models.html">Модели</a><a href="skills.html">Скиллы</a><a href="plugins.html">Плагины</a><a href="blog/index.html">Блог</a><a href="https://github.com/AntonLeon/awesome-free-vibecoding" target="_blank" rel="noopener">GitHub</a>
-      <a class="nav-telegram" href="https://vk.ru/club244624120" target="_blank" rel="noopener">ВКонтакте</a>
+      <a class="nav-telegram" href="https://vk.ru/club244624120" target="_blank" rel="noopener" data-vk-cta="1">ВКонтакте</a>
     </nav>
   </div>
 </header>
@@ -50,7 +50,7 @@
         <h1>Ежедневный дайджест про вайбкодинг без хайпа</h1>
         <p class="lead">Бесплатные модели и лимиты, скиллы, плагины и разборы ошибок для Claude Code, Cursor, DeepSeek Harness и Google Antigravity. Только факты и первоисточники.</p>
         <div class="hero-actions">
-          <a class="button primary" href="https://vk.ru/club244624120" target="_blank" rel="noopener">Подписаться во ВКонтакте</a>
+          <a class="button primary" href="https://vk.ru/club244624120" target="_blank" rel="noopener" data-vk-cta="1">Подписаться во ВКонтакте</a>
           <a class="button secondary" href="https://vk.com/share.php?url=https%3A%2F%2Fvk.ru%2Fclub244624120&amp;title=%D0%92%D0%B0%D0%B9%D0%B1%D0%BA%D0%BE%D0%B4%20Daily%20%E2%80%94%20%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B4%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82%20%D0%BF%D1%80%D0%BE%20%D0%98%D0%98%20%D0%B8%20%D0%B2%D0%B0%D0%B9%D0%B1%D0%BA%D0%BE%D0%B4%D0%B8%D0%BD%D0%B3%20%D0%B1%D0%B5%D0%B7%20%D1%85%D0%B0%D0%B9%D0%BF%D0%B0" target="_blank" rel="noopener">Поделиться сообществом</a>
         </div>
       </div>
@@ -201,7 +201,7 @@
     <p>Короткие проверяемые обновления про ИИ-инструменты и кодинг-агентов без спама, накруток и громких заголовков.</p>
   </div>
   <div class="cta-action">
-    <a class="button primary" href="https://vk.ru/club244624120" target="_blank" rel="noopener">Открыть сообщество во ВКонтакте</a>
+    <a class="button primary" href="https://vk.ru/club244624120" target="_blank" rel="noopener" data-vk-cta="1">Открыть сообщество во ВКонтакте</a>
   </div>
 </section>
   </main>
@@ -216,5 +216,26 @@
     <p class="footer-updated">Обновлено автоматически <time datetime="2026-12-29">29.12.2026</time></p>
   </div>
 </footer>
+  <script>
+(function () {
+  var map = {};
+  var base = "https://vk.ru/club244624120";
+  var params = new URLSearchParams(window.location.search);
+  var src = (params.get("utm_source") || "").trim().toLowerCase();
+  try {
+    if (src) {
+      sessionStorage.setItem("vk_utm_source", src);
+    } else {
+      src = (sessionStorage.getItem("vk_utm_source") || "").trim().toLowerCase();
+    }
+  } catch (e) {}
+  if (!src) return;
+  var target = map[src] || (base + (base.indexOf("?") === -1 ? "?" : "&") + "utm_source=" + encodeURIComponent(src));
+  var nodes = document.querySelectorAll('a[data-vk-cta="1"]');
+  for (var i = 0; i < nodes.length; i++) {
+    nodes[i].setAttribute("href", target);
+  }
+})();
+</script>
 </body>
 </html>
