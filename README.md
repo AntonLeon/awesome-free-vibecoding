@@ -1,12 +1,12 @@
 # awesome-free-vibecoding
 
-[![VK: Вайбкод Daily](https://img.shields.io/badge/VK-%D0%92%D0%B0%D0%B9%D0%B1%D0%BA%D0%BE%D0%B4__Daily-0077FF?logo=vk)](https://vk.ru/club244624120) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-1440D6)](https://antonleon.github.io/awesome-free-vibecoding/)
+[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-3B5BFF)](https://antonleon.github.io/awesome-free-vibecoding/)
 
 Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills, MCP servers, plugins, and practical vibecoding lifehacks (Claude Code, Cursor, Antigravity, DeepSeek Harness, Codex, Cline).
 
-Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily**](https://vk.ru/club244624120).
+Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
 
-**Last updated / Обновлено:** 29.12.2026 11:00 MSK
+**Last updated / Обновлено:** 29.12.2026 11:44 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -79,9 +79,9 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 ## Stay Updated / Как не пропускать
 
-This README is automatically generated from verified posts in [**Вайбкод Daily**](https://vk.ru/club244624120).
+This README is automatically generated from verified posts in [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
 
-Сообщество публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
+Канал публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
 - `#бесплатно` — бесплатные модели, лимиты, промо
 - `#скиллы` — скиллы для Claude Code, DeepSeek Harness, Antigravity
 - `#плагины` — плагины, расширения, MCP-серверы
