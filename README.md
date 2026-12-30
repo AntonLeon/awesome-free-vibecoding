@@ -1,12 +1,12 @@
 # awesome-free-vibecoding
 
-[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-3B5BFF)](https://antonleon.github.io/awesome-free-vibecoding/)
+[![Telegram: @vaibkod_daily](https://img.shields.io/badge/Telegram-%40vaibkod__daily-2CA5E0?logo=telegram)](https://vk.cc/d5r0eA) [![Landing page](https://img.shields.io/badge/Website-vaibkod--daily-3B5BFF)](https://antonleon.github.io/awesome-free-vibecoding/)
 
 Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills, MCP servers, plugins, and practical vibecoding lifehacks (Claude Code, Cursor, Antigravity, DeepSeek Harness, Codex, Cline).
 
-Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
+Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://vk.cc/d5r0eA).
 
-**Last updated / Обновлено:** 30.12.2026 11:00 MSK
+**Last updated / Обновлено:** 30.12.2026 21:24 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -17,26 +17,24 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 ## 🤖 Free Models on OpenRouter (Live API)
 
-| Model ID | Context | Link | First Seen |
-|---|---:|---|---|
-| `particle-ai/particle-1:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
-| `prime-intellect/intellect-4:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
-| `z-ai/glm-5.3:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/z-ai/glm-5.3:free) | 2026-12-25 |
-| `~z-ai/glm-latest:free` | 1 048 576 | [OpenRouter](https://openrouter.ai/~z-ai/glm-latest:free) | 2026-12-25 |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
-| `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
-| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
-| `scaledown/toolcall:free` | 1 000 000 | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
-| `google/gemma-4-26b-a4b-it:free` | 262 144 | [OpenRouter](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | 2026-12-25 |
-| `google/gemma-4-31b-it:free` | 262 144 | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
-| `recursive/flint-v1.1:free` | 262 144 | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
-| `~recursive/flint-latest:free` | 262 144 | [OpenRouter](https://openrouter.ai/~recursive/flint-latest:free) | 2026-12-25 |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
-| `google/lyria-3-clip-preview` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-3-clip-preview) | 2026-12-25 |
-| `google/lyria-3-pro-preview` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-3-pro-preview) | 2026-12-25 |
-| `google/lyria-4` | 1 048 576 | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
-| `liquid/lfm-3-1.7b:free` | 262 144 | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
-| `openrouter/free` | 200 000 | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
+| Model ID | Context | Status | Link | First Seen |
+|---|---:|---|---|---|
+| `particle-ai/particle-1:free` | 1 048 576 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
+| `recursive/flint-v1.1:free` | 262 144 | ✅ OK · 5.4с | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | ✅ OK · 0.2с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
+| `liquid/lfm-3-1.7b:free` | 262 144 | ✅ OK · 0.2с | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
+| `openrouter/free` | 200 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
+| `scaledown/toolcall:free` | 1 000 000 | 🛠 только tools | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
+| `prime-intellect/intellect-4:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
+| `z-ai/glm-5.3:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/z-ai/glm-5.3:free) | 2026-12-25 |
+| `google/gemma-4-31b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `google/gemma-4-26b-a4b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | 2026-12-25 |
+| `google/lyria-4` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
+| `google/lyria-3-clip-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-clip-preview) | 2026-12-25 |
+| `google/lyria-3-pro-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-pro-preview) | 2026-12-25 |
 
 ## 🧩 Agent Skills / Скиллы
 
@@ -82,7 +80,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 ## Stay Updated / Как не пропускать
 
-This README is automatically generated from verified posts in [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
+This README is automatically generated from verified posts in [**Вайбкод Daily (`@vaibkod_daily`)**](https://vk.cc/d5r0eA).
 
 Канал публикует только проверенные факты, источники и ограничения — без кликбейта и прогнозов:
 - `#бесплатно` — бесплатные модели, лимиты, промо
