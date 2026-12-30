@@ -392,6 +392,40 @@ table.data-table {
   font-weight: 500;
   vertical-align: middle;
 }
+.status-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.status-ok {
+  background: rgba(34, 197, 94, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+.status-tools {
+  background: rgba(90, 215, 242, 0.14);
+  color: #7dd3fc;
+  border: 1px solid rgba(90, 215, 242, 0.32);
+}
+.status-limited {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+.status-down {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.32);
+}
+.status-unknown {
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--rule);
+}
 
 /* Posts 2-col ruled grid */
 .posts-grid {
