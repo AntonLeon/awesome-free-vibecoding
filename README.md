@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://antonleon.github.io/awesome-free-vibecoding/?utm_source=github-awesome).
 
-**Last updated / Обновлено:** 29.12.2026 11:45 MSK
+**Last updated / Обновлено:** 30.12.2026 11:00 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -61,10 +61,12 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**Google выложила на GitHub репозиторий Agent Skills для Google Cloud**](https://github.com/google/skills) | Google опубликовала на GitHub репозиторий google/skills с Agent Skills для своих продуктов и технологий, включая Google Cloud. Навыки ставятся одной командой npx skills add… | GitHub Trending |
 | [**NVIDIA выложила в открытый доступ NOCA — агента для desktop, браузера и терминала**](https://github.com/NVIDIA/NOCA) | NVIDIA опубликовала на GitHub проект NOCA (NVIDIA Open Computer Agent) — экспериментальный набор инструментов с computer-use агентом и CLI для работы с desktop-приложениями,… | GitHub Trending |
 | [**MCP servers v2.10.0 закрывает утечку токена в mcp-server-git**](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) | Вышел релиз modelcontextprotocol/servers v2.10.0: в mcp-server-git исправлена уязвимость GHSA-wmqp-mjqx-wrvr, затронуты версии по 2026.12.18 включительно, исправление — в… | modelcontextprotocol/servers |
-| [**Опубликован просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub появился проект elvisc06/antigravity-context-viewer на JavaScript для Google Antigravity Desktop и CLI. По описанию репозитория, он показывает окно контекста в реальном… | elvisc06/antigravity-context-viewer |
 | [**Автор проверил 6 894 публичных MCP-эндпоинта и 30 российских шлюзов**](https://habr.com/ru/articles/1125534/) | Автор статьи на Habr сообщил, что проверил 6 894 удалённых MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов крупных российских компаний. Проверка шла по четырём… | Хабр ИИ |
 | [**PyModel выпустила Rust-MCP-сервер agy-fast-rs для Google Antigravity**](https://github.com/PyModel/agy-fast-rs) | Проект PyModel опубликовал на GitHub agy-fast-rs — MCP-сервер и плагин для Google Antigravity (приложение, IDE и CLI agy), написанный на Rust. Сервер объединяет поиск, правки,… | PyModel/agy-fast-rs |
 | [**ClickHouse выложила Loom — self-hosted сервер контекста для кодинг-агентов с MCP**](https://github.com/ClickHouse/loom) | ClickHouse опубликовала на GitHub проект Loom — self-hosted сервер, который связывает память агента, код и документацию в одном месте. По описанию репозитория, сервер поддерживает… | ClickHouse/loom |
+| [**На GitHub появился просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub опубликован репозиторий elvisc06/antigravity-context-viewer — инструмент для Google Antigravity Desktop и CLI. По описанию автора, он показывает расход контекстного окна… | elvisc06/antigravity-context-viewer |
+| [**Плагин co-op для Claude Code и Codex ищет конфликты слияния до записи кода агентом**](https://github.com/LeoBernazzoli/co-op) | На GitHub опубликован открытый плагин co-op для Claude Code, Codex и других кодинг-агентов. По описанию автора, он помогает команде заметить конфликт слияния до того, как… | LeoBernazzoli/co-op |
+| [**Плагин agy-companion добавляет сторонние модели в пикер Google Antigravity**](https://github.com/Jacksunwei/agy-companion) | На GitHub появился репозиторий Jacksunwei/agy-companion — плагин для Google Antigravity, который по описанию автора добавляет в нативный выбор моделей сторонних провайдеров по… | Jacksunwei/agy-companion |
 | [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
 
 ## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
@@ -73,6 +75,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 |---|---|---|
 | [**Fermion Research анонсировала Neutrino-2 — reasoning-модель 26B в 4.8 ГБ**](https://www.fermionresearch.com/research/neutrino-2/) | Fermion Research опубликовала анонс Neutrino-2 — reasoning-модели и движка, которые, по заявлению компании, занимают 4.8 ГБ при 26 млрд параметров. В комментариях на Hacker News… | fermionresearch.com |
 | [**ZeroTier сообщил об инциденте и рекомендовал пересоздать сети**](https://status.zerotier.com/posts/details/PEAUZTB) | ZeroTier сообщил об инциденте безопасности и рекомендовал пользователям создать новые сети и перенести все устройства. На бесплатном тарифе доступна одна сеть, поэтому для… | status.zerotier.com |
+| [**Anthropic удалила тест в Claude Desktop, собиравший хешированные идентификаторы устройств**](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | Anthropic опубликовала в справочном центре заметку об удалении теста по борьбе с мошенничеством, который с 15 по 27 декабря работал менее чем у 10% аккаунтов Free, Pro, Max и… | support.claude.com |
 | [**Habr разобрал, как не дать Mac уснуть во время работы ИИ-агента**](https://habr.com/ru/articles/1124844/) | В статье на Habr автор lumiomac разбирает, как macOS решает, когда переходить в сон, и какую блокировку сна держать, чтобы локальный ИИ-агент не остановился. Повод — ситуация,… | habr.com |
 
 ---
