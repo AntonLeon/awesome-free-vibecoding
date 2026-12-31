@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://vk.cc/d5r0eA).
 
-**Last updated / Обновлено:** 30.12.2026 21:24 MSK
+**Last updated / Обновлено:** 31.12.2026 11:00 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -19,22 +19,22 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 | Model ID | Context | Status | Link | First Seen |
 |---|---:|---|---|---|
-| `particle-ai/particle-1:free` | 1 048 576 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
-| `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
 | `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
-| `recursive/flint-v1.1:free` | 262 144 | ✅ OK · 5.4с | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | ✅ OK · 0.2с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
-| `liquid/lfm-3-1.7b:free` | 262 144 | ✅ OK · 0.2с | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
-| `openrouter/free` | 200 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
-| `scaledown/toolcall:free` | 1 000 000 | 🛠 только tools | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
-| `prime-intellect/intellect-4:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | ✅ OK · 0.5с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
+| `recursive/flint-v1.1:free` | 262 144 | ✅ OK · 1.5с | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
+| `liquid/lfm-3-1.7b:free` | 262 144 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
+| `openrouter/free` | 200 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
+| `particle-ai/particle-1:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
 | `z-ai/glm-5.3:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/z-ai/glm-5.3:free) | 2026-12-25 |
-| `google/gemma-4-31b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `prime-intellect/intellect-4:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
 | `google/gemma-4-26b-a4b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | 2026-12-25 |
-| `google/lyria-4` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
+| `google/gemma-4-31b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `scaledown/toolcall:free` | 1 000 000 | ❌ недоступна | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
 | `google/lyria-3-clip-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-clip-preview) | 2026-12-25 |
 | `google/lyria-3-pro-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-pro-preview) | 2026-12-25 |
+| `google/lyria-4` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
 
 ## 🧩 Agent Skills / Скиллы
 
@@ -48,6 +48,8 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**HeyGen выложила в открытый доступ видеоредактор HyperFrames с рендером HTML в MP4**](https://github.com/heygen-com/hyperframes) | На GitHub появился репозиторий heygen-com/hyperframes — открытый видеоредактор от HeyGen на TypeScript. По описанию проекта, видео можно монтировать, создавать и переделывать… | heygen-com/hyperframes |
 | [**Reverse API Engineer превращает сайты в типизированные API-клиенты для AI-агентов**](https://github.com/kalil0321/reverse-api-engineer) | В GitHub-трендах появился проект kalil0321/reverse-api-engineer — бесплатный Python-инструмент с лицензией MIT, который, по описанию, превращает сайты в типизированные… | GitHub Trending |
 | [**Аудит ClawHub нашёл 341 вредоносный навык из 2 857**](https://habr.com/ru/companies/bothub/articles/1126452/) | По сообщению автора статьи со ссылкой на Palo Alto Networks, ручной аудит каталога навыков ClawHub выявил 341 вредоносный навык из 2 857 — примерно каждый восьмой. Исследователь… | Хабр ИИ |
+| [**claude-mem сохраняет контекст между сессиями агентов и возвращает его в новые**](https://github.com/thedotmack/claude-mem) | На GitHub появился открытый проект thedotmack/claude-mem на TypeScript: он записывает действия агента во время сессии, сжимает их с помощью ИИ и подмешивает релевантный контекст в… | thedotmack/claude-mem |
+| [**Lintlang проверяет инструкции для ИИ-агентов и MCP-инструменты без модели**](https://github.com/hermes-labs-ai/lintlang) | На GitHub появился проект hermes-labs-ai/lintlang — Python-линтер для инструкций ИИ-агентов, системных промптов и описаний MCP-инструментов. Он сканирует AGENTS.md, CLAUDE.md и… | hermes-labs-ai/lintlang |
 | [**oil-video: скилл для Claude Code, Codex и Cursor для генерации моушн-видео**](https://github.com/oil-oil/oil-video) | На GitHub появился репозиторий oil-oil/oil-video — скилл для AI-агентов Claude Code, Codex и Cursor, который, по описанию автора, генерирует моушн-графику и видео. Часть стилей —… | github.com |
 
 ## 🔌 Plugins & MCP / Плагины и MCP
