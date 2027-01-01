@@ -6,7 +6,7 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 Автообновляемая подборка бесплатных моделей, лимитов, скиллов, плагинов и MCP-серверов для вайбкодинга. Ежедневные обновления и разборы без хайпа — в [**Вайбкод Daily (`@vaibkod_daily`)**](https://vk.cc/d5r0eA).
 
-**Last updated / Обновлено:** 31.12.2026 11:00 MSK
+**Last updated / Обновлено:** 01.01.2027 11:00 MSK
 
 ## 🆓 Бесплатно прямо сейчас / Free Right Now
 
@@ -19,22 +19,22 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 
 | Model ID | Context | Status | Link | First Seen |
 |---|---:|---|---|---|
-| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
+| `prime-intellect/intellect-4:free` | 1 048 576 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
 | `nvidia/nemotron-3.5-lightning:free` | 1 000 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 2026-12-25 |
+| `nvidia/nemotron-3.5-super-vl:free` | 1 000 000 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 2026-12-25 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 000 000 | ✅ OK · 0.5с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 2026-12-25 |
-| `recursive/flint-v1.1:free` | 262 144 | ✅ OK · 1.5с | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
+| `google/gemma-4-31b-it:free` | 262 144 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `recursive/flint-v1.1:free` | 262 144 | ✅ OK · 1.3с | [OpenRouter](https://openrouter.ai/recursive/flint-v1.1:free) | 2026-12-25 |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 2026-12-25 |
-| `liquid/lfm-3-1.7b:free` | 262 144 | ✅ OK · 0.4с | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
 | `openrouter/free` | 200 000 | ✅ OK · 0.3с | [OpenRouter](https://openrouter.ai/openrouter/free) | 2026-12-25 |
 | `particle-ai/particle-1:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/particle-ai/particle-1:free) | 2026-12-25 |
 | `z-ai/glm-5.3:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/z-ai/glm-5.3:free) | 2026-12-25 |
-| `prime-intellect/intellect-4:free` | 1 048 576 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/prime-intellect/intellect-4:free) | 2026-12-25 |
 | `google/gemma-4-26b-a4b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | 2026-12-25 |
-| `google/gemma-4-31b-it:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/google/gemma-4-31b-it:free) | 2026-12-25 |
+| `liquid/lfm-3-1.7b:free` | 262 144 | ⏳ 429 лимит | [OpenRouter](https://openrouter.ai/liquid/lfm-3-1.7b:free) | 2026-12-25 |
 | `scaledown/toolcall:free` | 1 000 000 | ❌ недоступна | [OpenRouter](https://openrouter.ai/scaledown/toolcall:free) | 2026-12-25 |
+| `google/lyria-4` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
 | `google/lyria-3-clip-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-clip-preview) | 2026-12-25 |
 | `google/lyria-3-pro-preview` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-3-pro-preview) | 2026-12-25 |
-| `google/lyria-4` | 1 048 576 | ❌ недоступна | [OpenRouter](https://openrouter.ai/google/lyria-4) | 2026-12-25 |
 
 ## 🧩 Agent Skills / Скиллы
 
@@ -62,11 +62,13 @@ Curated, **auto-updated** catalog of free AI coding models, limits, Agent Skills
 | [**NVIDIA выложила в открытый доступ NOCA — агента для desktop, браузера и терминала**](https://github.com/NVIDIA/NOCA) | NVIDIA опубликовала на GitHub проект NOCA (NVIDIA Open Computer Agent) — экспериментальный набор инструментов с computer-use агентом и CLI для работы с desktop-приложениями,… | GitHub Trending |
 | [**MCP servers v2.10.0 закрывает утечку токена в mcp-server-git**](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) | Вышел релиз modelcontextprotocol/servers v2.10.0: в mcp-server-git исправлена уязвимость GHSA-wmqp-mjqx-wrvr, затронуты версии по 2026.12.18 включительно, исправление — в… | modelcontextprotocol/servers |
 | [**Автор проверил 6 894 публичных MCP-эндпоинта и 30 российских шлюзов**](https://habr.com/ru/articles/1125534/) | Автор статьи на Habr сообщил, что проверил 6 894 удалённых MCP-эндпоинта из мировых реестров и 30 работающих продакшен-шлюзов крупных российских компаний. Проверка шла по четырём… | Хабр ИИ |
-| [**PyModel выпустила Rust-MCP-сервер agy-fast-rs для Google Antigravity**](https://github.com/PyModel/agy-fast-rs) | Проект PyModel опубликовал на GitHub agy-fast-rs — MCP-сервер и плагин для Google Antigravity (приложение, IDE и CLI agy), написанный на Rust. Сервер объединяет поиск, правки,… | PyModel/agy-fast-rs |
-| [**ClickHouse выложила Loom — self-hosted сервер контекста для кодинг-агентов с MCP**](https://github.com/ClickHouse/loom) | ClickHouse опубликовала на GitHub проект Loom — self-hosted сервер, который связывает память агента, код и документацию в одном месте. По описанию репозитория, сервер поддерживает… | ClickHouse/loom |
-| [**На GitHub появился просмотрщик контекста и квот для Google Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub опубликован репозиторий elvisc06/antigravity-context-viewer — инструмент для Google Antigravity Desktop и CLI. По описанию автора, он показывает расход контекстного окна… | elvisc06/antigravity-context-viewer |
 | [**Плагин co-op для Claude Code и Codex ищет конфликты слияния до записи кода агентом**](https://github.com/LeoBernazzoli/co-op) | На GitHub опубликован открытый плагин co-op для Claude Code, Codex и других кодинг-агентов. По описанию автора, он помогает команде заметить конфликт слияния до того, как… | LeoBernazzoli/co-op |
 | [**Плагин agy-companion добавляет сторонние модели в пикер Google Antigravity**](https://github.com/Jacksunwei/agy-companion) | На GitHub появился репозиторий Jacksunwei/agy-companion — плагин для Google Antigravity, который по описанию автора добавляет в нативный выбор моделей сторонних провайдеров по… | Jacksunwei/agy-companion |
+| [**Плагин Antigravity-agy-cmd для Google Antigravity маршрутизирует команды и субагентов по…**](https://github.com/zou172866/Antigravity-agy-cmd) | На GitHub опубликован open-source плагин Antigravity-agy-cmd для Google Antigravity (десктоп и IDE). По описанию репозитория, он подбирает встроенные команды и субагентов под… | zou172866/Antigravity-agy-cmd |
+| [**Опубликован antigravity-context-viewer: инспектор контекста и квот для Antigravity**](https://github.com/elvisc06/antigravity-context-viewer) | На GitHub появился публичный репозиторий elvisc06/antigravity-context-viewer — инструмент для Google Antigravity Desktop и CLI. По описанию автора, он показывает окно контекста в… | elvisc06/antigravity-context-viewer |
+| [**Плагин cache-tax для Claude Code поддерживает промпт-кэш тёплым и оценивает стоимость…**](https://github.com/karanb192/cache-tax) | На GitHub опубликован плагин cache-tax для Claude Code, написанный на TypeScript. По описанию репозитория, он поддерживает промпт-кэш тёплым во время перерывов и показывает оценку… | karanb192/cache-tax |
+| [**PyModel выпустила MCP-сервер agy-fast-rs на Rust для Google Antigravity**](https://github.com/PyModel/agy-fast-rs) | PyModel опубликовала на GitHub проект agy-fast-rs — MCP-сервер и плагин на Rust для Google Antigravity (приложение, IDE и CLI agy). По описанию авторов, он объединяет поиск,… | PyModel/agy-fast-rs |
+| [**ClickHouse выложила на GitHub Loom — self-hosted контекст для Claude Code, Codex и Cursor**](https://github.com/ClickHouse/loom) | ClickHouse опубликовала на GitHub проект Loom — self-hosted слой контекста для coding-агентов. По описанию репозитория, он объединяет общую память, граф кода и документацию на… | ClickHouse/loom |
 | [**Apple и сообщество MCP выпустили стабильный Swift SDK 1.0**](https://habr.com/ru/articles/1124952/) | Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. По сообщению источника, SDK позволяет подключать AI-ассистентов к функциям и данным приложений. | habr.com |
 
 ## ⚡ Lifehacks & Free Tiers / Лайфхаки и доступы
